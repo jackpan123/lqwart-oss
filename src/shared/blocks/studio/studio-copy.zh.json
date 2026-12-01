@@ -667,7 +667,7 @@
   "Failed to fetch": "网络连接失败，请重试。",
   "Add reference": "添加参考",
   "Add references": "添加参考",
-  "Enter text to freely combine reference assets and generate a video.": "输入描述，自由组合参考素材，生成视频。",
+  "Describe the video and how the reference images should be combined in it.": "描述视频内容，以及参考图片要如何组合进画面。",
   "British": "英式英语",
   "American": "美式英语",
   "male": "男声",
@@ -773,5 +773,18 @@
   "Ukrainian": "乌克兰语",
   "Unknown": "未注明",
   "Vietnamese": "越南语",
-  "Young adult": "青年"
+  "Young adult": "青年",
+  "Middle Aged": "中年",
+  "Young Adult": "青年",
+  "Characters Animation": "动画角色",
+  "Expressive Narrator": "富有表现力的旁白",
+  "Graceful Lady": "优雅女声",
+  "Trustworthy Man": "可信赖男声",
+  "Calm Woman": "沉稳女声",
+  "Diligent Man": "勤勉男声",
+  "News Anchor (Mandarin)": "新闻主播（普通话）",
+  "Executive (Mandarin)": "商务精英（普通话）",
+  "Warm Girl (Mandarin)": "温暖少女（普通话）",
+  "Gentle Youth (Mandarin)": "温柔少年（普通话）",
+  "Radio Host (Mandarin)": "电台主持（普通话）"
 }

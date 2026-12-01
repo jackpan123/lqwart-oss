@@ -862,7 +862,7 @@
     "upscaleRange": "当前视频 {seconds} 秒，此模型最多支持 {max} 秒。"
   },
   "conversations": {
-    "new": "New Agent",
+    "new": "新建 Agent",
     "list": "查看全部会话",
     "tasks": "任务",
     "create": "创建会话",
