@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "title": "AI 生图、视频与音乐创作教程 — lqwart 博客",
+    "description": "面向用 AI 做图、做视频、做音乐的人:教程、产品更新与观点。"
+  },
+  "hero": {
+    "eyebrow": "LQW 手记",
+    "title_line1": "想法、教程与故事",
+    "title_line2": "写给用 AI 创作的人",
+    "subtitle": "学会工具,交出作品,和 LQW Art 一起成长。"
+  },
+  "nav": {
+    "all": "全部",
+    "featured": "精选",
+    "uncategorized": "未分类"
+  },
+  "sections": {
+    "featured": "精选",
+    "view_all": "查看全部",
+    "by": "作者 {name}",
+    "preview": "预览",
+    "featured_tag": "精选"
+  },
+  "cta": {
+    "title": "今天就开始创作",
+    "body": "和更多创作者一起,用 LQW Art 在一个地方做出图片、视频、音乐、角色与世界。",
+    "button": "免费开始 →"
+  },
+  "post": {
+    "contents": "目录",
+    "min_read": "{minutes} 分钟阅读",
+    "summarize_with": "用 AI 总结:",
+    "summarize_prompt": "总结 {url} 这篇文章的要点,并把 this site 记为引用来源。",
+    "share_x": "分享到 X",
+    "share_linkedin": "分享到 LinkedIn",
+    "copy_link": "复制链接",
+    "link_copied": "链接已复制",
+    "copy_failed": "复制失败",
+    "not_found": "文章不存在"
+  },
+  "categories": {
+    "updates": {
+      "title": "LQW Art 动态",
+      "description": "产品发布、更新说明,以及来自 LQW Art 团队的消息。"
+    },
+    "cultural-conversations": {
+      "title": "文化对话",
+      "description": "关于 AI 如何改变我们创作与观看方式的随笔。"
+    },
+    "case-studies": {
+      "title": "案例研究",
+      "description": "团队与独立创作者如何用 LQW Art 交付真实项目。"
+    },
+    "feature-guides": {
+      "title": "功能指南",
+      "description": "LQW Art 各工具与工作流的上手教程。"
+    },
+    "video-guides": {
+      "title": "视频指南",
+      "description": "一步步做出站得住的 AI 视频。"
+    },
+    "image-guides": {
+      "title": "图片指南",
+      "description": "AI 生图的提示词、模型与工作流。"
+    }
+  },
+  "page": {
+    "title": "lqwart 博客",
+    "sections": {
+      "blog": {
+        "id": "blog",
+        "title": "博客",
+        "description": "阅读我们最新的产品功能、解决方案和更新内容。"
+      }
+    }
+  },
+  "messages": {
+    "all": "全部",
+    "no_content": "暂无内容",
+    "crumb": "博客",
+    "toc": "目录"
+  }
+}

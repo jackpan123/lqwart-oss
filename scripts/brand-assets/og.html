@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>og</title>
+<style>
+  @font-face {
+    font-family: 'Bricolage';
+    src: url('../../src/config/style/fonts/bricolage-grotesque-latin.woff2') format('woff2');
+    font-weight: 200 800;
+    font-display: block;
+  }
+  html, body { margin: 0; padding: 0; background: #2a2a2a; }
+  /* 卡片钉在视口左上角、精确 1200×630 —— 之后按这个 region 截图即得标准 OG 尺寸 */
+  .og {
+    position: fixed; top: 0; left: 0;
+    width: 1200px; height: 630px;
+    background: #090a0a;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    font-family: 'Bricolage', ui-sans-serif, system-ui, sans-serif;
+    overflow: hidden;
+  }
+  .lockup { display: flex; align-items: center; gap: 22px; }
+  .mark { width: 104px; height: 104px; display: block; }
+  .word { font-size: 96px; font-weight: 700; color: #fff; letter-spacing: -.035em; line-height: 1; }
+  .tag {
+    margin-top: 34px; font-size: 27px; font-weight: 400;
+    color: #8b9096; letter-spacing: .01em;
+  }
+  .dot { color: #4a4f55; margin: 0 12px; }
+  /* 底部一条极窄的高光,给纯黑画面一点收边,不喧宾夺主 */
+  .rule {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 4px;
+    background: linear-gradient(90deg, #fff 0%, #fff 22%, #1a1c1e 22%, #1a1c1e 100%);
+  }
+</style></head>
+<body>
+<div class="og">
+  <div class="lockup">
+    <svg class="mark" viewBox="0 0 32 32" fill="#ffffff">
+      <path fill-rule="evenodd" clip-rule="evenodd"
+        d="M16 0C7.16 0 0 7.16 0 16s7.16 16 16 16 16-7.16 16-16S24.84 0 16 0ZM6 11.5h9v9H6zm15.5 0c-2.485 0-4.5 2.015-4.5 4.5s2.015 4.5 4.5 4.5 4.5-2.015 4.5-4.5-2.015-4.5-4.5-4.5Z"/>
+    </svg>
+    <span class="word">lqwart</span>
+  </div>
+  <div class="tag">One AI creation suite<span class="dot">·</span>Image<span class="dot">·</span>Video<span class="dot">·</span>Music</div>
+  <div class="rule"></div>
+</div>
+</body></html>

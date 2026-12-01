@@ -1,0 +1,25 @@
+{
+  "password": {
+    "title": "Password",
+    "description": "Change the password you use to sign in with email.",
+    "no_credential": "This account signs in with a social provider and has no password to change.",
+    "current": "Current password",
+    "new": "New password",
+    "confirm": "Confirm new password",
+    "submit": "Update password",
+    "success": "Password updated. Your other devices have been signed out.",
+    "mismatch": "The new passwords do not match.",
+    "too_short": "Password must be at least 8 characters.",
+    "failed": "Could not update password."
+  },
+  "delete": {
+    "title": "Delete account",
+    "description": "Permanently close this account.",
+    "tip": "This signs you out everywhere, removes your sign-in methods, and hides your library. Remaining credits are forfeited. This cannot be undone.",
+    "confirm_label": "Type your email address ({email}) to confirm",
+    "submit": "Delete my account",
+    "mismatch": "The email address does not match.",
+    "failed": "Could not delete account.",
+    "success": "Your account has been deleted."
+  }
+}

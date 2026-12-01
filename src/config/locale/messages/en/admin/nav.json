@@ -1,0 +1,16 @@
+{
+  "console": "Admin",
+  "people": "People",
+  "users": "Users",
+  "roles": "Roles",
+  "permissions": "Permissions",
+  "credits": "Credit ledger",
+  "catalog": "Catalog",
+  "providers": "Providers",
+  "templates": "Templates",
+  "settings": "Settings",
+  "profile": "My profile",
+  "home": "Back to site",
+  "support": "Support",
+  "no_permission": "You do not have access to this page."
+}

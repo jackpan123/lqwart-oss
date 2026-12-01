@@ -1,0 +1,65 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Cloudflare Workers deployment of the web app (OpenNext). Replace the
+  // placeholders marked TODO with values from your own Cloudflare account.
+  "name": "lqwart",
+  // Custom entry that wraps the OpenNext worker: `/api/agent/ws` WebSocket
+  // upgrades go to the AgentRelay Durable Object, everything else to OpenNext.
+  "main": "src/worker.ts",
+  "alias": {
+    "#open-next-worker": "./.open-next/worker.js",
+  },
+  "compatibility_date": "2026-07-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "minify": true,
+  // next-themes serializes its startup function into HTML; injected
+  // name-preservation helpers would be undefined in the browser.
+  "keep_names": false,
+  "assets": {
+    "binding": "ASSETS",
+    "directory": ".open-next/assets",
+  },
+  // TODO: add your custom domain(s), e.g.
+  // "routes": [{ "pattern": "studio.example.com", "custom_domain": true }],
+  "services": [
+    {
+      "binding": "WORKER_SELF_REFERENCE",
+      "service": "lqwart",
+    },
+  ],
+  // Postgres access from workerd goes through Hyperdrive
+  // (src/core/db/postgres.ts requires this binding on Workers).
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "TODO-your-hyperdrive-config-id",
+    },
+  ],
+  // ISR / fetch cache for OpenNext (see open-next.config.ts). Create the bucket
+  // first; `wrangler deploy` does not create R2 buckets.
+  "r2_buckets": [
+    {
+      "binding": "NEXT_INC_CACHE_R2_BUCKET",
+      "bucket_name": "lqwart-opennext-cache",
+    },
+  ],
+  "durable_objects": {
+    "bindings": [
+      { "name": "AGENT_RELAY", "class_name": "AgentRelay" },
+      { "name": "NEXT_CACHE_DO_QUEUE", "class_name": "DOQueueHandler" },
+      { "name": "NEXT_TAG_CACHE_DO_SHARDED", "class_name": "DOShardedTagCache" },
+    ],
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["AgentRelay"] },
+    { "tag": "v2", "new_sqlite_classes": ["DOQueueHandler", "DOShardedTagCache"] },
+  ],
+  // Move the Worker close to the database based on observed traffic.
+  "placement": { "mode": "smart" },
+  "vars": {
+    "DATABASE_PROVIDER": "postgresql",
+  },
+  "observability": {
+    "enabled": true,
+  },
+}

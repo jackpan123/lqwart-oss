@@ -1,0 +1,16 @@
+{
+  "console": "管理后台",
+  "people": "用户与权限",
+  "users": "用户",
+  "roles": "角色",
+  "permissions": "权限",
+  "credits": "积分流水",
+  "catalog": "目录",
+  "providers": "模型供应商",
+  "templates": "模板",
+  "settings": "系统设置",
+  "profile": "我的资料",
+  "home": "返回站点",
+  "support": "联系支持",
+  "no_permission": "你没有访问此页面的权限。"
+}

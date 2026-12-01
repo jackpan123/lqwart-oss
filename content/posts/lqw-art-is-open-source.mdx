@@ -1,0 +1,28 @@
+---
+title: LQW Art is now open source
+description: The full LQW Art creation studio, including the Director agent, the generation kernel and the provider adapters, is available under the Apache License 2.0.
+created_at: 2026-11-27
+author_name: LQW Art contributors
+author_image: /logo.png
+image: /preview.png
+category: updates
+featured: true
+---
+
+LQW Art started as a hosted product. The source code is now public under the Apache License 2.0, so anyone can run, study and extend it.
+
+## What is in the repository
+
+- **The web studio**: image, video and audio tools, characters and worlds, the asset library and the Director editor with its multi-track timeline.
+- **The Director agent**: planning, script and storyboard generation, spend confirmation, shot generation and review, and timeline assembly.
+- **The generation kernel**: job intake, credit reservation and settlement, dispatch to providers and reconciliation.
+- **Provider adapters** for fal, OpenRouter, BytePlus, Kling, MiniMax and others, plus a registry that lets you choose routes and prices.
+- **Platform services** for the API, the executor and video rendering.
+
+## What is not included
+
+Showcase media, third-party catalogs and the hosted service's private configuration are not part of the release. Showcase slots fall back to neutral placeholders until you add your own media.
+
+## Getting started
+
+Read the self-hosting guide in the repository's `docs/` folder. You will need a Postgres database, S3-compatible object storage and API keys for the providers you want to use.

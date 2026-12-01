@@ -1,0 +1,283 @@
+/*
+ * 博客页专用样式。
+ * 只在 (landing)/blog 下的页面 import,不进全站 global.css。
+ */
+
+/* 吸顶分类胶囊(账本 2-7) */
+.blog-tag-btn {
+  display: inline-flex;
+  align-items: center;
+  height: 34px;
+  padding: 0 16px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.7);
+  background: transparent;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+.blog-tag-btn:hover {
+  border-color: #fb23c2;
+  color: #fff;
+  background: rgba(251, 35, 194, 0.15);
+}
+.blog-tag-btn.active {
+  border-color: #fb23c2;
+  color: #fff;
+  background: #fb23c2;
+}
+
+.blog-no-scrollbar {
+  scrollbar-width: none;
+}
+.blog-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* 首页 h1 渐变字色(账本 2-4) */
+.blog-hero-title {
+  color: transparent;
+  background: linear-gradient(180deg, #fff, rgba(255, 255, 255, 0.4));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* 卡片(账本 2-13 / 2-14) */
+.blog-card {
+  --card-radius: clamp(8px, 1.8vw, 18px);
+  border-radius: var(--card-radius);
+  transition: background-color 0.3s ease;
+}
+.blog-card-media {
+  border-radius: var(--card-radius);
+}
+.blog-card-content {
+  padding: clamp(10px, 1.2vw, 14px) clamp(12px, 1.5vw, 16px)
+    clamp(12px, 1.5vw, 16px);
+}
+.blog-card-arrow {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #fb23c2;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s ease;
+  z-index: 2;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+.group:hover .blog-card-arrow {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 分类芯片(账本 2-14) */
+.blog-chip {
+  display: inline-block;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #ff82db;
+  background: rgba(251, 35, 194, 0.18);
+  border-radius: 4px;
+}
+
+/* 文章页三栏(账本 4-7) */
+.blog-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+.blog-sidebar {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .blog-layout {
+    grid-template-columns: 200px 1fr 56px;
+    gap: 48px;
+  }
+  .blog-sidebar {
+    display: block;
+    align-self: start;
+    position: sticky;
+    top: 96px;
+  }
+}
+
+/* 分享钮复制后的提示(账本 4-10) */
+.blog-share-status {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.65);
+  text-align: center;
+  opacity: 0;
+  transform: translateY(4px);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+  min-height: 14px;
+}
+.blog-share-status.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+.prose-blog {
+  min-width: 0;
+}
+.prose-blog h2 {
+  font-size: 28px;
+  font-weight: 700;
+  font-family: var(--font-display), Inter, sans-serif;
+  letter-spacing: -0.02em;
+  margin-top: 48px;
+  margin-bottom: 16px;
+  color: #fff;
+  scroll-margin-top: 112px;
+}
+.prose-blog h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 32px;
+  margin-bottom: 12px;
+  color: #fff;
+  scroll-margin-top: 112px;
+}
+.prose-blog h4 {
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 24px;
+  margin-bottom: 8px;
+  color: #fff;
+}
+.prose-blog h2 > a,
+.prose-blog h3 > a,
+.prose-blog h4 > a {
+  color: inherit;
+  text-decoration: none;
+}
+.prose-blog p {
+  font-size: 16px;
+  line-height: 28px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 20px;
+}
+.prose-blog a {
+  color: #ff82db;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.prose-blog a:hover {
+  color: #ffc0eb;
+}
+.prose-blog ul,
+.prose-blog ol {
+  font-size: 16px;
+  line-height: 28px;
+  color: rgba(255, 255, 255, 0.6);
+  margin-bottom: 24px;
+  padding-left: 24px;
+}
+.prose-blog ul {
+  list-style-type: disc;
+}
+.prose-blog ol {
+  list-style-type: decimal;
+}
+.prose-blog li {
+  margin-bottom: 12px;
+}
+.prose-blog strong {
+  color: #fff;
+  font-weight: 700;
+}
+.prose-blog blockquote {
+  border-left: 3px solid rgba(255, 130, 219, 0.7);
+  margin: 24px 0;
+  padding: 8px 0 8px 16px;
+  color: rgba(255, 255, 255, 0.75);
+  font-style: italic;
+}
+.prose-blog img {
+  width: 100%;
+  border-radius: 14px;
+  margin: 28px 0;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.prose-blog video,
+.prose-blog iframe {
+  display: block;
+  width: 100%;
+  border-radius: 14px;
+  margin: 28px 0;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #121314;
+}
+.prose-blog video {
+  height: auto;
+}
+.prose-blog iframe {
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+.prose-blog pre {
+  background: #121314;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 16px;
+  overflow-x: auto;
+  margin: 24px 0;
+}
+.prose-blog code {
+  font-family:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+    'Courier New', monospace;
+  font-size: 14px;
+}
+.prose-blog :not(pre) > code {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  padding: 1px 6px;
+  color: #ffd8f1;
+}
+.prose-blog table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 24px 0;
+  font-size: 15px;
+  line-height: 24px;
+  color: rgba(255, 255, 255, 0.6);
+}
+.prose-blog th {
+  text-align: left;
+  font-weight: 600;
+  color: #fff;
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+.prose-blog td {
+  padding: 10px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+.prose-blog hr {
+  border: none;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.12);
+  margin: 28px 0;
+}

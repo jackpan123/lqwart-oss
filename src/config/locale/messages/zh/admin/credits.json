@@ -1,0 +1,20 @@
+{
+  "title": "积分流水",
+  "tabs": {
+    "all": "全部",
+    "grant": "发放",
+    "consume": "消耗"
+  },
+  "columns": {
+    "transaction": "流水号",
+    "user": "用户",
+    "amount": "变动",
+    "remaining": "本笔剩余",
+    "type": "类型",
+    "scene": "来源",
+    "note": "备注",
+    "created": "时间",
+    "expires": "过期时间",
+    "metadata": "详情"
+  }
+}

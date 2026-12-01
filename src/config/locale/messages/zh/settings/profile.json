@@ -1,0 +1,11 @@
+{
+  "title": "个人资料",
+  "description": "你在团队成员面前和分享链接中显示的信息。",
+  "email": "邮箱",
+  "name": "显示名称",
+  "avatar": "头像",
+  "save": "保存资料",
+  "saved": "资料已保存",
+  "name_required": "请填写显示名称。",
+  "signed_out": "登录后即可管理账户。"
+}

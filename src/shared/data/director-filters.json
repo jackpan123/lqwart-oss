@@ -1,0 +1,56 @@
+[
+  {
+    "id": "lut-warm",
+    "name": "暖调",
+    "nameEn": "Warm",
+    "intensity": 1,
+    "lutUrl": "/luts/warm.json",
+    "coverUrl": "/luts/warm.svg",
+    "size": 17
+  },
+  {
+    "id": "lut-cool",
+    "name": "冷调",
+    "nameEn": "Cool",
+    "intensity": 1,
+    "lutUrl": "/luts/cool.json",
+    "coverUrl": "/luts/cool.svg",
+    "size": 17
+  },
+  {
+    "id": "lut-mono",
+    "name": "黑白",
+    "nameEn": "Mono",
+    "intensity": 1,
+    "lutUrl": "/luts/mono.json",
+    "coverUrl": "/luts/mono.svg",
+    "size": 17
+  },
+  {
+    "id": "lut-vintage",
+    "name": "复古褪色",
+    "nameEn": "Vintage",
+    "intensity": 1,
+    "lutUrl": "/luts/vintage.json",
+    "coverUrl": "/luts/vintage.svg",
+    "size": 17
+  },
+  {
+    "id": "lut-contrast",
+    "name": "高对比",
+    "nameEn": "High Contrast",
+    "intensity": 1,
+    "lutUrl": "/luts/contrast.json",
+    "coverUrl": "/luts/contrast.svg",
+    "size": 17
+  },
+  {
+    "id": "lut-teal-orange",
+    "name": "青橙电影",
+    "nameEn": "Teal & Orange",
+    "intensity": 1,
+    "lutUrl": "/luts/teal-orange.json",
+    "coverUrl": "/luts/teal-orange.svg",
+    "size": 17
+  }
+]

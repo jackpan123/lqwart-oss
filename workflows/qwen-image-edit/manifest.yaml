@@ -1,0 +1,122 @@
+# WorkflowManifest —— Qwen-Image-Edit 2511 自建批(W4 首个正式上架,
+# 拍板 §5-b:开放权重双供给 fal 主供 + Modal 自建备供 → registry.priority=100)。
+# 承担矩阵行:iedit.inpaint / iedit.remove-object / iedit.photo-editor /
+# img.i2i 等(施工建议 §1 家族 4);首发单图指令编辑,多参考图(image2/3)
+# 与 int8_convrot 对照留调优项。
+slug: qwen-image-edit
+canonicalModelId: qwen-image-edit-2511
+capability: image.i2i
+mediaType: image
+
+# 平台参数 → workflow_api.json 节点寻址。imageUrl 特殊:app 层先下载到
+# ComfyUI input 目录再把本地文件名写 41.image(node 地址是最终落点,
+# 校验器据此判存在性);冒烟/测试可用 imageB64 内联,同一落点。
+inputSchema:
+  prompt:
+    type: string
+    required: true
+    node: ["151.prompt"] # 正向 TextEncodeQwenImageEditPlus
+  negativePrompt:
+    type: string
+    required: false
+    # 注意:lightning 4 步定档下 KSampler cfg=1.0,ComfyUI 在 cfg≈1.0 时跳过
+    # uncond 分支 —— **负向条件在数学上不参与计算,此参数当前无效**。保留
+    # 声明是为将来的非 lightning 分支;平台侧亦未接通(CreateVideoJobRequest
+    # 无此字段),不必为它单独发契约变更。
+    node: ["149.prompt"]
+  imageUrl:
+    type: image-url
+    required: true
+    node: ["41.image"] # LoadImage;app 层 URL→input 目录文件名翻译
+  seed:
+    type: number
+    required: false
+    node: ["169.seed"]
+
+dependencies:
+  models:
+    - name: qwen_image_edit_2511_fp8mixed.safetensors
+      source: "hf:Comfy-Org/Qwen-Image-Edit_ComfyUI"
+      revision: "e9e85de74a8f48c1e3e2656617626348675a2f21"
+      sha256: "c9fdc158e46d3b61ef75f21ae866ca2fe808bf4a53643120d1c1e87c19280a4e"
+      sizeBytes: 20533762817
+      license: "apache-2.0" # HF repo license tag 2026-08-07 核验;上游 Qwen 同 Apache-2.0
+      commercialUse: allowed
+    - name: qwen_2.5_vl_7b_fp8_scaled.safetensors
+      source: "hf:Comfy-Org/Qwen-Image_ComfyUI"
+      revision: "46839d338df81ce625d5fae27d7e370314c0fbc9"
+      sha256: "cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4"
+      sizeBytes: 9384670680
+      license: "apache-2.0"
+      commercialUse: allowed
+    - name: qwen_image_vae.safetensors
+      source: "hf:Comfy-Org/Qwen-Image_ComfyUI"
+      revision: "46839d338df81ce625d5fae27d7e370314c0fbc9"
+      sha256: "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f"
+      sizeBytes: 253806246
+      license: "apache-2.0"
+      commercialUse: allowed
+    - name: Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors
+      source: "hf:lightx2v/Qwen-Image-Edit-2511-Lightning"
+      revision: "d74eba145674fd7e31b949324e148e21e7118abd"
+      sha256: "22226e8d05d354bb356627d428809f5afd7819399b077238a2b70a82883a904f"
+      sizeBytes: 849608296
+      license: "apache-2.0" # HF repo license tag 2026-08-07 核验(lightx2v 蒸馏 LoRA)
+      commercialUse: allowed
+  customNodes: [] # 全核心节点(TextEncodeQwenImageEditPlus 等 v0.30.2 内建)
+
+runtime:
+  gpu: L40S # 48GB:fp8 组合权重 ~31GB(20.5+9.4+0.25+0.85),施工建议 §2 档位
+  timeoutSeconds: 600
+  scaledownWindowSeconds: 300
+  memorySnapshot: false # 基线关;snapshot 对照组归 W4 门禁实测
+  maxContainers: 2 # 首发上闸;门禁排队演练时按需临时调
+
+# 精度定档存证(施工建议 §2 末门禁:"fp8 对质量的影响无第三方评测,须做
+# bf16 vs fp8 的 golden-set 对照后再定生产精度")。2026-08-08 在内网 A800
+# 上执行 —— bf16 组合实测占 54.8GiB,L40S 48GB 装不下,只有 80GB 卡跑得了。
+# 判定:24 组盲评中 fp8 被判"明显更差" 0%、L1 硬失败 0 次 → fp8 可接受。
+precision:
+  chosen: fp8mixed
+  comparedAgainst: bf16
+  evidenceRef: docs/runbooks/qwen-precision-ab.md
+  decidedAt: "2026-08-08"
+
+benchmark:
+  # 冒烟实测(2026-08-07,N=2,L4 验证档 override——非生产定档,非 09-03
+  # ColdStartMeasurementProtocol 协议值,不可用于判 W4 冷启门/成本门):
+  #   cold(GPU 函数直调): 全程 192.2s = 容器起 26s + run 150.8s
+  #                        (含 31GB fp8 组合首次 Volume→加载,24GB offload)
+  #   warm(换 seed 重放): run 46.9s(offload 换页拖慢;≈$0.010/张 @L4)
+  # L40S 定档实测(权重常驻免 offload)待 Modal 付费档开通后按协议补测。
+  p95LatencySeconds: null
+  unitCostUsdEst: null
+  goldenSampleRef: "workflows/qwen-image-edit/golden/"
+
+source:
+  template: "Comfy-Org/workflow_templates@5097de61ef09fe75466716ac0b200515f5ea078f:templates/image_qwen_image_edit_2511.json"
+  templateLicense: MIT
+  conversion: >-
+    官方 2511 模板为 Subgraph 形态;workflow_api.json 为手工展开的扁平派生:
+    lightning 分支定档(4 步 / cfg 1.0 / Lightning LoRA 常载,对应模板
+    ComfySwitchNode true 路径)、单图首发(去 image2/image3 口)、去
+    FluxKontextMultiReferenceLatentMethod(模板内 Note 明示 Comfy-Org 打包
+    权重不需要)。部署冒烟为语义权威校验(PoC 纪律)。
+
+# registry seed 派生节(AC5 单一源):W4-4 上架迁移由 workflows:seed 生成。
+# priority=100 = 备供(fal 主供 priority 50 行在迁移中手写,无 workflows/
+# 资产不受本 manifest 管辖)。pricing 对齐 runbook §4.2 拍板:4 credits
+# 起步(gemini-3-pro/gpt-image-2 同档);unitCostUsdEst 0.015 取估算区间
+# 上沿(15-30 GPU·s),上架实测替换;COGS 守卫 ≤30% 月度复盘。
+registry:
+  family: qwen-image
+  displayName: "Qwen Image Edit 2511"
+  capabilities: { i2i: true }
+  priority: 100
+  enabled: true
+  pricing:
+    priceVersionId: pv0-qwen-image-edit-2511
+    credits: 4
+    unit: job
+    unitCostUsdEst: 0.015
+    effectiveAtMs: 1786320000000 # 2026-08-10 00:00 UTC(预计上架窗)

@@ -1,0 +1,65 @@
+{
+  "fields": {
+    "transaction_no": "Transaction No",
+    "description": "Description",
+    "type": "Type",
+    "scene": "Scene",
+    "credits": "Credits",
+    "expires_at": "Expires At",
+    "created_at": "Created At",
+    "action": "Action"
+  },
+  "summary": {
+    "available": {
+      "title": "Available",
+      "description": "Balance minus held — what you can spend now"
+    },
+    "balance": {
+      "title": "Balance",
+      "description": "Total active credits granted to you"
+    },
+    "held": {
+      "title": "Held",
+      "description": "Temporarily frozen for generations in progress"
+    }
+  },
+  "reservations": {
+    "title": "Recent Generations",
+    "empty": "No generation records yet",
+    "fields": {
+      "id": "Reservation",
+      "job": "Job",
+      "credits": "Credits",
+      "state": "State",
+      "created_at": "Created At"
+    }
+  },
+  "list": {
+    "title": "Credits Records",
+    "tabs": {
+      "all": "All",
+      "spent": "Spent",
+      "granted": "Granted",
+      "refunded": "Refunded"
+    },
+    "fields": {
+      "time": "Time",
+      "type": "Type",
+      "name": "Name",
+      "credits": "Credits"
+    },
+    "kinds": {
+      "spent": "Spent",
+      "granted": "Granted",
+      "refunded": "Refunded"
+    },
+    "older": "Earlier →",
+    "empty": "No credit activity yet"
+  },
+  "view": {
+    "title": "Credits Balance",
+    "buttons": {
+      "purchase": "How to get credits"
+    }
+  }
+}

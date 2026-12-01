@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "provider": "Provider",
+    "lanes": "Lanes",
+    "media_types": "Media",
+    "credentials": "Credentials",
+    "credential_env": "Env var",
+    "configured": "Configured",
+    "missing": "Missing",
+    "adapter": "Adapter",
+    "drift": "Registry drift",
+    "model": "Model",
+    "family": "Family",
+    "provider_model_id": "Provider model id",
+    "priority": "Priority",
+    "enabled": "Enabled",
+    "constraints": "Capabilities",
+    "status": "Status",
+    "credits": "Credits",
+    "tool": "Tool",
+    "provider_slug": "Provider",
+    "default_routing": "Default (model routing)",
+    "route_count": "Routes",
+    "action": "Action"
+  },
+  "list": {
+    "title": "Providers",
+    "crumbs": {
+      "admin": "Admin",
+      "providers": "Providers"
+    },
+    "tabs": {
+      "providers": "Providers",
+      "models": "Model Routes",
+      "overrides": "Tool Overrides"
+    }
+  },
+  "models": {
+    "title": "Model Routes",
+    "description": "Which provider serves each model. Switch = enable/disable or re-prioritize routes; jobs pin the winning route at accept time.",
+    "enable": "Enable",
+    "disable": "Disable",
+    "delete": "Delete",
+    "add_route": "Add route",
+    "confirm_delete": "Delete this route? Disable it first if you only want to pause traffic.",
+    "no_routes": "No routes — the model is not servable."
+  },
+  "overrides": {
+    "title": "Tool Overrides",
+    "description": "Pin a provider for one tool+model pair; everything else keeps following the model's default routing. Empty selection = back to default.",
+    "add": "Add override",
+    "no_overrides": "No overrides — every tool follows model default routing.",
+    "confirm_delete": "Remove this override and return to model default routing?"
+  },
+  "secrets": {
+    "title": "API keys are never stored in the database",
+    "description": "Keys live in Secret Manager (Cloud Run env) only. This page shows whether each credential env var is set — set them with gcloud/wrangler and refresh."
+  }
+}

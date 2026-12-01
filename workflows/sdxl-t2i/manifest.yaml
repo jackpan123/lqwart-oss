@@ -1,0 +1,86 @@
+# WorkflowManifest(蓝图 05-13 B.3)—— Modal ComfyUI PoC 首个 slug。
+# 定位:验证管线形态(W4 最小先行),不是五权重家族排期的一部分
+# (docs/Modal自建配方施工建议.md 仍待拍板)。
+slug: sdxl-t2i
+canonicalModelId: sdxl-1.0
+capability: image.t2i
+mediaType: image
+
+# 平台参数 → workflow_api.json 节点寻址(API 格式 node id)。
+# 偏离蓝图标注:B.3 的 node 是单地址;SDXL base+refiner 双编码器要求
+# prompt 同写两处,故此处 node 允许数组 —— 建议回写 05-13 时定为规范。
+inputSchema:
+  prompt:
+    type: string
+    required: true
+    node: ["6.text", "15.text"] # base 与 refiner 的正向 CLIPTextEncode
+  negativePrompt:
+    type: string
+    required: false
+    node: ["7.text", "16.text"]
+  seed:
+    type: number
+    required: false
+    node: ["10.noise_seed"] # base KSamplerAdvanced;refiner add_noise=disable,种子无效
+
+dependencies:
+  models:
+    - name: sd_xl_base_1.0.safetensors
+      source: "hf:stabilityai/stable-diffusion-xl-base-1.0"
+      revision: "462165984030d82259a11f4367a4eed129e94a7b"
+      sha256: "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b"
+      sizeBytes: 6938078334
+      license: "openrail++" # CreativeML Open RAIL++-M:使用限制型,可商用
+      commercialUse: allowed # 蓝图 05-13 B.5 白名单逐字点名 SDXL
+    - name: sd_xl_refiner_1.0.safetensors
+      source: "hf:stabilityai/stable-diffusion-xl-refiner-1.0"
+      revision: "5d4cfe854c9a9a87939ff3653551c2b3c99a4356"
+      sha256: "7440042bbdc8a24813002c09b6b69b64dc90fded4472613437b7f55f9b7d9c5f"
+      sizeBytes: 6075981930
+      license: "openrail++"
+      commercialUse: allowed
+  customNodes: [] # 全核心节点(模板实测 25 节点,API 折叠后 11 计算节点)
+
+runtime:
+  gpu: L4 # 24GB,$0.000222/s ≈ $0.80/h(modal.com/pricing,2026-08-07 核验)
+  timeoutSeconds: 600 # ≤ job.deadlineAt(accept 默认 10min)
+  scaledownWindowSeconds: 300
+  memorySnapshot: false # PoC 基线不开;W4 按 5-14 门补 snapshot 对照组
+  maxContainers: 2 # runaway 上闸(Starter 档 GPU 并发硬顶 10)
+
+# registry seed 派生节(AC5 单一源,W4 工具链回填):值与迁移 0009 逐字
+# 对齐——0009 是 PoC 手写先例,自本节起 seed 由 workflows:seed 生成、
+# workflows:lint 校验一致性。pricing 是上架决策值(credits=5 为机制验证
+# 值,非定价决策,见 0009 头注),与 benchmark 实测值语义分离。
+registry:
+  family: sdxl
+  displayName: "SDXL 1.0 (Modal PoC)"
+  capabilities: { t2i: true, validation_only: true }
+  priority: 50
+  enabled: true
+  pricing:
+    priceVersionId: pv0-sdxl-1.0
+    credits: 5
+    unit: job
+    unitCostUsdEst: 0.013
+    effectiveAtMs: 1786060800000
+
+benchmark:
+  # PoC 冒烟实测(2026-08-07,N=4,非 09-03 ColdStartMeasurementProtocol
+  # 的 p95 协议值 —— 不可用于判 W4 冷启门/成本比门):
+  #   cold(独立冒烟):   全程 169.4s = 容器启动 27s + GPU run 121.4s
+  #                      (含首次权重 Volume→VRAM)+ 下载 3.1s
+  #   cold(平台全链):   spec 总时长 114s(含注册/受理/轮询节拍)
+  #   warm(换 seed 重算): GPU run 12.2s,客户端全程 15.9s
+  #   warm(同参缓存命中): GPU run 1.8s(ComfyUI 节点缓存)
+  p95LatencySeconds: null
+  unitCostUsdEst: 0.004 # 实测 warm ≈18 GPU·s × L4 $0.000222/s;不含冷启/缩容空转分摊(计价模型属 W4)
+  goldenSampleRef: "workflows/sdxl-t2i/golden/"
+
+# 溯源(蓝图外新增字段):模板库原件 pin。workflow.json = UI 格式库原件
+# (不手编);workflow_api.json = 同图 API 格式派生物(links 表驱动转换,
+# 折叠 PrimitiveNode/Note;部署冒烟为权威校验)。
+source:
+  template: "Comfy-Org/workflow_templates@5097de61ef09fe75466716ac0b200515f5ea078f:templates/sdxl_simple_example.json"
+  templateLicense: MIT
+  conversion: "ui-to-api via links-table fold (scripts 见 PR 描述);正式化补 CI 一致性检查(openIssue)"

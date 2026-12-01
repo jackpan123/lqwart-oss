@@ -1,0 +1,11 @@
+{
+  "title": "Profile",
+  "description": "How you appear to teammates and in shared links.",
+  "email": "Email",
+  "name": "Display name",
+  "avatar": "Avatar",
+  "save": "Save profile",
+  "saved": "Profile saved",
+  "name_required": "Please enter a display name.",
+  "signed_out": "Sign in to manage your account."
+}

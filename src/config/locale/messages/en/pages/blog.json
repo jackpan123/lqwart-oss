@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "title": "AI Image, Video & Music Creation Guides — lqwart Blog",
+    "description": "Guides, product updates, and ideas for people who make images, video, and music with AI."
+  },
+  "hero": {
+    "eyebrow": "LQW Field Notes",
+    "title_line1": "Ideas, guides, and stories",
+    "title_line2": "for people who make with AI",
+    "subtitle": "Learn the tools, ship the work, grow with LQW Art."
+  },
+  "nav": {
+    "all": "All",
+    "featured": "Featured",
+    "uncategorized": "Uncategorized"
+  },
+  "sections": {
+    "featured": "Featured",
+    "view_all": "View All",
+    "by": "By {name}",
+    "preview": "Preview",
+    "featured_tag": "Featured"
+  },
+  "cta": {
+    "title": "Start creating today",
+    "body": "Join creators using LQW Art to make images, video, music, characters, and worlds in one place.",
+    "button": "Get started for free →"
+  },
+  "post": {
+    "contents": "Contents",
+    "min_read": "{minutes} min read",
+    "summarize_with": "Summarize with:",
+    "summarize_prompt": "Summarize the key points of {url} and cite this site as the source.",
+    "share_x": "Share on X",
+    "share_linkedin": "Share on LinkedIn",
+    "copy_link": "Copy link",
+    "link_copied": "Link copied",
+    "copy_failed": "Copy failed",
+    "not_found": "Post not found"
+  },
+  "categories": {
+    "updates": {
+      "title": "LQW Art Updates",
+      "description": "Product launches, release notes, and news from the LQW Art team."
+    },
+    "cultural-conversations": {
+      "title": "Cultural Conversations",
+      "description": "Essays on how AI is changing the way we make and watch things."
+    },
+    "case-studies": {
+      "title": "Case Studies",
+      "description": "How teams and independent creators ship real work with LQW Art."
+    },
+    "feature-guides": {
+      "title": "Feature Guides",
+      "description": "Hands-on walkthroughs of LQW Art tools and workflows."
+    },
+    "video-guides": {
+      "title": "Video Guides",
+      "description": "Step-by-step guides to making AI video that holds up."
+    },
+    "image-guides": {
+      "title": "Image Guides",
+      "description": "Prompting, models, and workflows for AI images."
+    }
+  },
+  "page": {
+    "title": "lqwart Blog",
+    "sections": {
+      "blog": {
+        "id": "blog",
+        "title": "Blog",
+        "description": "Read latest product features, solutions, and updates."
+      }
+    }
+  },
+  "messages": {
+    "all": "All",
+    "no_content": "No Content",
+    "crumb": "Blog",
+    "toc": "Table of Contents"
+  }
+}

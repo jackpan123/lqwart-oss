@@ -1,0 +1,59 @@
+{
+  "fields": {
+    "provider": "供应商",
+    "lanes": "车道",
+    "media_types": "媒体",
+    "credentials": "凭据",
+    "credential_env": "环境变量",
+    "configured": "已配置",
+    "missing": "缺失",
+    "adapter": "适配器",
+    "drift": "名录漂移",
+    "model": "模型",
+    "family": "家族",
+    "provider_model_id": "供应商模型 id",
+    "priority": "优先级",
+    "enabled": "启用",
+    "constraints": "能力",
+    "status": "状态",
+    "credits": "积分价",
+    "tool": "工具",
+    "provider_slug": "供应商",
+    "default_routing": "默认(随模型路由)",
+    "route_count": "路由数",
+    "action": "操作"
+  },
+  "list": {
+    "title": "供应商",
+    "crumbs": {
+      "admin": "管理后台",
+      "providers": "供应商"
+    },
+    "tabs": {
+      "providers": "供应商",
+      "models": "模型路由",
+      "overrides": "工具覆盖"
+    }
+  },
+  "models": {
+    "title": "模型路由",
+    "description": "哪个供应商服务哪个模型。切换 = 启用/禁用或调整优先级;受理时把胜出的路由钉在作业上,零发版。",
+    "enable": "启用",
+    "disable": "禁用",
+    "delete": "删除",
+    "add_route": "新增路由",
+    "confirm_delete": "删除这条路由?只想暂停流量的话先禁用即可。",
+    "no_routes": "无路由 —— 该模型不可服务。"
+  },
+  "overrides": {
+    "title": "工具覆盖",
+    "description": "把某个「工具+模型」钉到一家供应商,其余全部继续跟随模型默认路由。留空 = 回到默认。",
+    "add": "新增覆盖",
+    "no_overrides": "暂无覆盖 —— 所有工具跟随模型默认路由。",
+    "confirm_delete": "移除该覆盖并回到模型默认路由?"
+  },
+  "secrets": {
+    "title": "API 密钥永不入库",
+    "description": "密钥只存 Secret Manager(Cloud Run env)。本页只显示各凭据环境变量是否已设置 —— 用 gcloud/wrangler 配置后刷新即可。"
+  }
+}

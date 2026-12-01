@@ -1,0 +1,11 @@
+{
+  "title": "Permissions",
+  "description": "Codes checked by the console. Roles grant them; run pnpm rbac:init after upgrading to add new ones.",
+  "columns": {
+    "code": "Code",
+    "title": "Meaning",
+    "resource": "Area",
+    "action": "Action",
+    "created": "Added"
+  }
+}

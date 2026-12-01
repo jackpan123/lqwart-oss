@@ -1,0 +1,115 @@
+{
+  "title": "Workspace",
+  "personal": {
+    "title": "You are in your personal workspace",
+    "description": "Switch to a team workspace from the top-left switcher, or create one to invite teammates.",
+    "create": "Create a workspace"
+  },
+  "general": {
+    "title": "Workspace",
+    "description": "Name and basics.",
+    "name": "Name",
+    "save": "Save",
+    "saved": "Workspace renamed.",
+    "role_hint": "Your role: {role}"
+  },
+  "members": {
+    "title": "Members",
+    "description": "People in this workspace and what they can do.",
+    "you": "you",
+    "remove": "Remove",
+    "removed": "Member removed.",
+    "role_updated": "Role updated.",
+    "empty": "No members yet."
+  },
+  "roles": {
+    "owner": "Owner",
+    "admin": "Admin",
+    "member": "Member"
+  },
+  "invite": {
+    "title": "Invite teammates",
+    "description": "Invitations expire after 7 days. Copy the link and send it yourself if the email does not arrive.",
+    "email": "Email address",
+    "role": "Role",
+    "submit": "Send invitation",
+    "sent": "Invitation created.",
+    "link": "Invite link",
+    "copy": "Copy link",
+    "copied": "Link copied.",
+    "pending": "Pending invitations",
+    "expires": "Expires {date}",
+    "cancel": "Cancel",
+    "cancelled": "Invitation cancelled.",
+    "none": "No pending invitations."
+  },
+  "danger": {
+    "title": "Leave or delete",
+    "leave": "Leave workspace",
+    "leave_tip": "You will lose access to this workspace. The owner can invite you again.",
+    "left": "You left the workspace.",
+    "delete": "Delete workspace",
+    "delete_tip": "Removes the workspace and all memberships. This cannot be undone.",
+    "delete_confirm": "Type the workspace name ({name}) to confirm",
+    "deleted": "Workspace deleted."
+  },
+  "credits": {
+    "title": "Workspace credits",
+    "description": "A shared pool every member spends from. Move credits in from your personal balance; the owner can move them back.",
+    "pool": "Workspace pool",
+    "personal": "Your personal balance",
+    "available": "available",
+    "held": "{count} held by running jobs",
+    "amount": "Credits",
+    "direction_in": "Move into workspace",
+    "direction_out": "Move back to me",
+    "submit": "Transfer",
+    "done": "Moved {count} credits.",
+    "expiry_note": "Credits keep their original expiry when moved.",
+    "delete_note": "Deleting the workspace returns whatever is left in the pool to the owner.",
+    "readonly": "Only the owner or an admin can move credits into this workspace.",
+    "errors": {
+      "INSUFFICIENT_CREDITS": "Not enough available credits.",
+      "FORBIDDEN": "You are not allowed to do that.",
+      "NOT_A_MEMBER": "You are not a member of this workspace.",
+      "INVALID_AMOUNT": "Enter a whole number of credits.",
+      "HELD_RESERVATIONS": "Some credits are held by running jobs. Try again later."
+    }
+  },
+  "plan": {
+    "title": "Team plan",
+    "description": "A monthly credit tier for the whole workspace. Credits land in the workspace pool every billing period.",
+    "none": "No team plan yet.",
+    "none_hint": "Pick a monthly credit tier and pay for what the team creates — never per seat.",
+    "readonly": "Only the owner or an admin can choose a plan.",
+    "choose": "Choose a plan",
+    "manage": "Manage",
+    "dialog_title": "Choose a team plan",
+    "interval_month": "Billed monthly",
+    "interval_year": "Billed annually",
+    "credits_per_period": "{count} credits per period",
+    "next_renewal": "Renews on {date}",
+    "ends": "Ends on {date}",
+    "status_active": "Active",
+    "status_trialing": "Trial",
+    "status_pending": "Pending",
+    "status_pending_cancel": "Cancels at period end",
+    "status_canceled": "Canceled",
+    "status_paused": "Paused",
+    "status_expired": "Expired"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again."
+  },
+  "invite_page": {
+    "title": "You're invited",
+    "description": "{inviter} invited you to join {organization} on LQW Art.",
+    "sign_in": "Sign in to accept",
+    "accept": "Accept invitation",
+    "decline": "Decline",
+    "accepted": "Welcome to {organization}!",
+    "declined": "Invitation declined.",
+    "invalid": "This invitation is invalid, expired, or was sent to a different email address.",
+    "wrong_account": "This invitation was sent to {email}. You are signed in as {current}."
+  }
+}

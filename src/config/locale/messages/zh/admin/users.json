@@ -1,0 +1,50 @@
+{
+  "title": "用户",
+  "not_found": "该用户已不存在。",
+  "search": {
+    "label": "邮箱",
+    "placeholder": "输入邮箱后按回车查找"
+  },
+  "columns": {
+    "id": "ID",
+    "name": "名称",
+    "avatar": "头像",
+    "email": "邮箱",
+    "roles": "角色",
+    "verified": "已验证",
+    "credits": "积分",
+    "created": "注册时间",
+    "ip": "注册 IP",
+    "locale": "语言",
+    "source": "来源",
+    "actions": ""
+  },
+  "actions": {
+    "edit": "编辑资料",
+    "roles": "调整角色",
+    "credits": "增加积分"
+  },
+  "edit": {
+    "title": "编辑用户",
+    "submit": "保存资料",
+    "saved": "资料已保存"
+  },
+  "roles_form": {
+    "title": "用户角色",
+    "field": "角色",
+    "submit": "保存角色",
+    "saved": "角色已保存",
+    "invalid": "所选角色中有不存在的角色。"
+  },
+  "grant": {
+    "title": "增加积分",
+    "amount": "增加数量",
+    "days": "有效期（天）",
+    "days_hint": "填 0 表示永不过期。",
+    "note": "流水备注",
+    "note_placeholder": "管理员发放",
+    "submit": "增加积分",
+    "granted": "积分已到账",
+    "positive": "请输入大于 0 的整数。"
+  }
+}

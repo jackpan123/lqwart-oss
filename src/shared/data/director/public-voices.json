@@ -1,0 +1,283 @@
+[
+  {
+    "accent": null,
+    "ageGroup": "young",
+    "displayNameI18n": {
+      "en": "Allison",
+      "zh": "Allison"
+    },
+    "gender": "female",
+    "id": "bea973a5-aac8-5864-a4f4-1bef506e4207",
+    "languages": [
+      "en-US"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "en_female_allison_uranus_bigtts",
+    "useCases": [
+      "narration",
+      "advertising"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "young",
+    "displayNameI18n": {
+      "en": "Jenny",
+      "zh": "Jenny"
+    },
+    "gender": "female",
+    "id": "47835fcd-2b3b-5598-9be6-f6daff4a95e8",
+    "languages": [
+      "en-US"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "en_female_jenny_uranus_bigtts",
+    "useCases": [
+      "narration",
+      "role_play"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "middle_aged",
+    "displayNameI18n": {
+      "en": "Joanne",
+      "zh": "Joanne"
+    },
+    "gender": "female",
+    "id": "07cd703c-8488-510e-b2a4-c579519292f9",
+    "languages": [
+      "en-US"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "en_female_joanne_uranus_bigtts",
+    "useCases": [
+      "narration"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "young",
+    "displayNameI18n": {
+      "en": "Alex",
+      "zh": "Alex"
+    },
+    "gender": "male",
+    "id": "da72f27d-ba46-53c8-9a7c-6d460e19712b",
+    "languages": [
+      "en-US"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "en_male_alex_uranus_bigtts",
+    "useCases": [
+      "narration",
+      "role_play"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "middle_aged",
+    "displayNameI18n": {
+      "en": "David",
+      "zh": "David"
+    },
+    "gender": "male",
+    "id": "9c353ffd-6042-5214-9caa-1afa53b14d93",
+    "languages": [
+      "en-US"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "en_male_david_uranus_bigtts",
+    "useCases": [
+      "narration",
+      "advertising"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "middle_aged",
+    "displayNameI18n": {
+      "en": "Deep Voice",
+      "zh": "低沉男声"
+    },
+    "gender": "male",
+    "id": "d2c59a88-1f1d-5066-ad02-02526df21bbc",
+    "languages": [
+      "en-US"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "en_male_deep-voice_uranus_bigtts",
+    "useCases": [
+      "role_play"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "young",
+    "displayNameI18n": {
+      "en": "Cancan",
+      "zh": "灿灿"
+    },
+    "gender": "female",
+    "id": "b19e56b4-075a-5110-8d7c-71884ba26572",
+    "languages": [
+      "zh-CN"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "zh_female_cancan_uranus_bigtts",
+    "useCases": [
+      "narration",
+      "role_play"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "young",
+    "displayNameI18n": {
+      "en": "Sisi",
+      "zh": "爽快思思"
+    },
+    "gender": "female",
+    "id": "11305288-482d-55b2-b3ea-089383f525c3",
+    "languages": [
+      "zh-CN"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "zh_female_shuangkuaisisi_uranus_bigtts",
+    "useCases": [
+      "narration"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "young",
+    "displayNameI18n": {
+      "en": "Xiaoyuan",
+      "zh": "甜美小源"
+    },
+    "gender": "female",
+    "id": "acb887ef-107a-5913-bde9-0cac39f349b4",
+    "languages": [
+      "zh-CN"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "zh_female_tianmeixiaoyuan_uranus_bigtts",
+    "useCases": [
+      "role_play"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "teen",
+    "displayNameI18n": {
+      "en": "Girl Next Door",
+      "zh": "邻家女孩"
+    },
+    "gender": "female",
+    "id": "33cc9298-81d3-59ef-b0e8-50e7226affbc",
+    "languages": [
+      "zh-CN"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "zh_female_linjianvhai_uranus_bigtts",
+    "useCases": [
+      "role_play"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "middle_aged",
+    "displayNameI18n": {
+      "en": "Male Narrator",
+      "zh": "男声旁白"
+    },
+    "gender": "male",
+    "id": "0650a03d-e6a4-5a27-9631-0e248ee91e4a",
+    "languages": [
+      "zh-CN"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "zh_male_dayi_uranus_bigtts",
+    "useCases": [
+      "narration"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  },
+  {
+    "accent": null,
+    "ageGroup": "young",
+    "displayNameI18n": {
+      "en": "Young Male",
+      "zh": "青年男声"
+    },
+    "gender": "male",
+    "id": "f479d878-dd86-59b4-a6cd-cddd417a5ad8",
+    "languages": [
+      "zh-CN"
+    ],
+    "model": "seed-audio-1.0",
+    "providerSpeakerId": "zh_male_m191_uranus_bigtts",
+    "useCases": [
+      "narration"
+    ],
+    "voiceTypes": [
+      "natural"
+    ],
+    "avatarUrl": null,
+    "previewUrl": null
+  }
+]

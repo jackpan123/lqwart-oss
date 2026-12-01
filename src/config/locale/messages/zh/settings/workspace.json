@@ -1,0 +1,115 @@
+{
+  "title": "工作区",
+  "personal": {
+    "title": "你现在在个人工作区",
+    "description": "从左上角的切换器切到团队工作区，或者新建一个来邀请同事。",
+    "create": "创建工作区"
+  },
+  "general": {
+    "title": "工作区",
+    "description": "名称与基本信息。",
+    "name": "名称",
+    "save": "保存",
+    "saved": "工作区已改名。",
+    "role_hint": "你的角色：{role}"
+  },
+  "members": {
+    "title": "成员",
+    "description": "这个工作区里的人以及他们的角色。",
+    "you": "你",
+    "remove": "移除",
+    "removed": "成员已移除。",
+    "role_updated": "角色已更新。",
+    "empty": "还没有成员。"
+  },
+  "roles": {
+    "owner": "所有者",
+    "admin": "管理员",
+    "member": "成员"
+  },
+  "invite": {
+    "title": "邀请同事",
+    "description": "邀请 7 天内有效。如果邮件没送到，复制链接自己发给对方即可。",
+    "email": "邮箱地址",
+    "role": "角色",
+    "submit": "发送邀请",
+    "sent": "邀请已创建。",
+    "link": "邀请链接",
+    "copy": "复制链接",
+    "copied": "链接已复制。",
+    "pending": "待接受的邀请",
+    "expires": "{date} 过期",
+    "cancel": "取消",
+    "cancelled": "邀请已取消。",
+    "none": "没有待接受的邀请。"
+  },
+  "danger": {
+    "title": "退出或删除",
+    "leave": "退出工作区",
+    "leave_tip": "你将失去这个工作区的访问权限，所有者可以再次邀请你。",
+    "left": "你已退出工作区。",
+    "delete": "删除工作区",
+    "delete_tip": "删除工作区及全部成员关系，此操作无法撤销。",
+    "delete_confirm": "输入工作区名称（{name}）以确认",
+    "deleted": "工作区已删除。"
+  },
+  "credits": {
+    "title": "工作区积分",
+    "description": "所有成员共用的积分池。从你的个人余额划入;owner 可以划回。",
+    "pool": "工作区积分池",
+    "personal": "你的个人余额",
+    "available": "可用",
+    "held": "{count} 分被进行中的任务冻结",
+    "amount": "积分",
+    "direction_in": "划入工作区",
+    "direction_out": "划回我的账户",
+    "submit": "划拨",
+    "done": "已划拨 {count} 分。",
+    "expiry_note": "划拨不改变积分原来的到期时间。",
+    "delete_note": "删除工作区时,池里剩余的积分会退回 owner。",
+    "readonly": "只有 owner 或 admin 能往这个工作区划入积分。",
+    "errors": {
+      "INSUFFICIENT_CREDITS": "可用积分不足。",
+      "FORBIDDEN": "你没有权限这么做。",
+      "NOT_A_MEMBER": "你不是这个工作区的成员。",
+      "INVALID_AMOUNT": "请输入整数积分。",
+      "HELD_RESERVATIONS": "有积分被进行中的任务冻结,稍后再试。"
+    }
+  },
+  "plan": {
+    "title": "团队套餐",
+    "description": "整个工作区共用的每月积分档位，每个计费周期自动进入工作区积分池。",
+    "none": "还没有团队套餐。",
+    "none_hint": "选一个每月积分档位，按团队的创作量付费，不按席位。",
+    "readonly": "只有 owner 或 admin 能选择套餐。",
+    "choose": "选择套餐",
+    "manage": "管理",
+    "dialog_title": "选择团队套餐",
+    "interval_month": "按月付费",
+    "interval_year": "按年付费",
+    "credits_per_period": "每期 {count} 积分",
+    "next_renewal": "{date} 续费",
+    "ends": "{date} 到期",
+    "status_active": "生效中",
+    "status_trialing": "试用中",
+    "status_pending": "待生效",
+    "status_pending_cancel": "周期末取消",
+    "status_canceled": "已取消",
+    "status_paused": "已暂停",
+    "status_expired": "已过期"
+  },
+  "errors": {
+    "generic": "出了点问题，请重试。"
+  },
+  "invite_page": {
+    "title": "你收到了邀请",
+    "description": "{inviter} 邀请你加入 LQW Art 上的 {organization}。",
+    "sign_in": "登录后接受",
+    "accept": "接受邀请",
+    "decline": "拒绝",
+    "accepted": "欢迎加入 {organization}！",
+    "declined": "已拒绝邀请。",
+    "invalid": "这个邀请无效、已过期，或发给了另一个邮箱。",
+    "wrong_account": "这个邀请发给了 {email}，你当前登录的是 {current}。"
+  }
+}

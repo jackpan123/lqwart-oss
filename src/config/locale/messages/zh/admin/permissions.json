@@ -1,0 +1,11 @@
+{
+  "title": "权限",
+  "description": "后台校验的权限码，由角色授予。升级后运行 pnpm rbac:init 以补齐新增权限。",
+  "columns": {
+    "code": "权限码",
+    "title": "含义",
+    "resource": "范围",
+    "action": "操作",
+    "created": "添加时间"
+  }
+}

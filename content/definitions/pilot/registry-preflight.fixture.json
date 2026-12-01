@@ -1,0 +1,73 @@
+{
+  "snapshotVersion": "2026-08-20T00:00:00.000Z",
+  "provenance": "shadow-fixture",
+  "models": [
+    {
+      "canonicalModelId": "gpt-image-2",
+      "status": "live",
+      "capabilities": ["image.t2i", "image.i2i"],
+      "activePrice": {
+        "priceVersionId": "pv49-gpt-image-2",
+        "unit": "job"
+      },
+      "routes": [
+        {
+          "routeId": "fal:openai/gpt-image-2",
+          "capability": "image.t2i",
+          "providerSlug": "fal",
+          "providerModelId": "openai/gpt-image-2",
+          "priority": 50,
+          "enabled": true,
+          "adapterDialectKey": "fal.image.gpt-image"
+        },
+        {
+          "routeId": "fal-i2i:openai/gpt-image-2/edit",
+          "capability": "image.i2i",
+          "providerSlug": "fal",
+          "providerModelId": "openai/gpt-image-2/edit",
+          "priority": 55,
+          "enabled": true,
+          "adapterDialectKey": "fal.image.gpt-image"
+        },
+        {
+          "routeId": "openrouter:openai/gpt-image-2",
+          "capability": "image.t2i",
+          "providerSlug": "openrouter",
+          "providerModelId": "openai/gpt-image-2",
+          "priority": 100,
+          "enabled": true,
+          "adapterDialectKey": null
+        }
+      ]
+    },
+    {
+      "canonicalModelId": "seedance-2.0",
+      "status": "live",
+      "capabilities": ["video.t2v", "video.i2v", "video.audio"],
+      "activePrice": {
+        "priceVersionId": "pv49-seedance-2.0",
+        "unit": "second"
+      },
+      "routes": [
+        {
+          "routeId": "fal-t2v46:bytedance/seedance-2.0/text-to-video",
+          "capability": "video.t2v",
+          "providerSlug": "fal",
+          "providerModelId": "bytedance/seedance-2.0/text-to-video",
+          "priority": 50,
+          "enabled": true,
+          "adapterDialectKey": "fal.video.generic"
+        },
+        {
+          "routeId": "fal-i2v46:bytedance/seedance-2.0/image-to-video",
+          "capability": "video.i2v",
+          "providerSlug": "fal",
+          "providerModelId": "bytedance/seedance-2.0/image-to-video",
+          "priority": 55,
+          "enabled": true,
+          "adapterDialectKey": "fal.video.generic"
+        }
+      ]
+    }
+  ]
+}

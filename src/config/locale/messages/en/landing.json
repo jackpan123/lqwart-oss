@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "studio": "Studio",
+    "director": "Director",
+    "pricing": "Pricing",
+    "blog": "Blog",
+    "docs": "Docs",
+    "github": "GitHub",
+    "signIn": "Log in",
+    "openStudio": "Open studio",
+    "getStarted": "Get started",
+    "menu": "Open menu",
+    "close": "Close menu"
+  },
+  "hero": {
+    "eyebrow": "Open-source AI creation studio",
+    "title": "From one sentence to a finished film",
+    "subtitle": "Generate and edit images, video and audio with the models you choose, keep characters consistent from shot to shot, and let the Director agent plan, shoot and cut a whole piece for you.",
+    "primary": "Open the studio",
+    "secondary": "View on GitHub"
+  },
+  "features": {
+    "title": "One workspace for the whole production",
+    "subtitle": "Every tool writes to the same library, so a character you design or a clip you generate is ready for the next step.",
+    "items": {
+      "director": {
+        "title": "Director agent",
+        "body": "Describe a story and review the plan: script, cast, storyboard and shot list. Approve it and the agent generates, reviews and assembles the cut on a multi-track timeline."
+      },
+      "image": {
+        "title": "Image tools",
+        "body": "Text-to-image and image editing with upscaling, background replacement, expansion, multi-view and more, routed to the provider you configure."
+      },
+      "video": {
+        "title": "Video tools",
+        "body": "Text- and image-to-video, extend, restyle, relight, lip-sync and motion transfer, with per-second pricing shown before you spend."
+      },
+      "audio": {
+        "title": "Audio tools",
+        "body": "Music, voice-over, sound effects and voice cloning that drop straight into the Director timeline."
+      },
+      "characters": {
+        "title": "Characters and worlds",
+        "body": "Build reusable characters with reference sheets and versions, and 3D worlds you can frame shots in."
+      },
+      "models": {
+        "title": "Bring your own models",
+        "body": "Adapters for fal, OpenRouter, BytePlus, Kling, MiniMax and others. Add your keys, pick the routes, and keep the credit ledger in your own database."
+      }
+    }
+  },
+  "steps": {
+    "title": "How a Director project runs",
+    "items": {
+      "describe": {
+        "title": "Describe",
+        "body": "Start from a sentence, a script or reference images. Choose the format, length and style."
+      },
+      "review": {
+        "title": "Review the plan",
+        "body": "Edit the script, characters and storyboard before anything is generated. You approve every spend."
+      },
+      "export": {
+        "title": "Generate and export",
+        "body": "Shots are generated, checked and placed on the timeline. Trim, re-take or add captions, then export."
+      }
+    }
+  },
+  "cta": {
+    "title": "Run it on your own infrastructure",
+    "body": "LQW Art is released under the Apache License 2.0. Deploy the web app and the platform services, connect a Postgres database and object storage, and add the provider keys you want to use.",
+    "primary": "Read the self-hosting guide",
+    "secondary": "Open the studio"
+  },
+  "footer": {
+    "tagline": "An open-source studio for AI images, video, audio and films.",
+    "product": "Product",
+    "resources": "Resources",
+    "legal": "Legal",
+    "about": "About",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "license": "Released under the Apache License 2.0.",
+    "copyright": "© {year} LQW Art contributors"
+  }
+}

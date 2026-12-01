@@ -1,0 +1,575 @@
+
+
+
+.oa-model-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 39;
+  background: rgba(9, 9, 10, 0.7);
+}
+
+.oa-model-dialog {
+  position: absolute;
+  
+  inset: 0 auto 0 8px;
+  z-index: 40;
+  display: flex;
+  width: min(800px, calc(100% - 24px));
+  /* 宿主比视口矮时(聊天列上盖着的表单面板,批⑦)按宿主高;右栏宿主本就
+     ≈ 100vh − 64,取 min 对它无影响。 */
+  height: min(calc(100vh - 64px), 100%);
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(214, 225, 255, 0.12);
+  border-radius: 20px;
+  background: rgb(27, 29, 31);
+  box-shadow: 0 8px 64px rgba(0, 0, 0, 0.55);
+  color: #f7f7f8;
+  container-type: inline-size;
+}
+
+.oa-model-header {
+  display: flex;
+  height: 56px;
+  flex: 0 0 56px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 19px;
+}
+
+.oa-model-header h2 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.oa-model-header-actions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.oa-model-plain-button {
+  display: inline-flex;
+  height: 32px;
+  cursor: pointer;
+  align-items: center;
+  gap: 6px;
+  border-radius: 9px;
+  padding: 0 8px;
+  color: #d9dbde;
+  font-size: 13px;
+}
+
+.oa-model-plain-button:hover {
+  background: rgba(255, 255, 255, 0.07);
+}
+.oa-model-close {
+  width: 32px;
+  justify-content: center;
+  padding: 0;
+}
+.oa-model-done {
+  background: #f2f2f3;
+  color: #161719;
+  font-weight: 650;
+}
+
+/* ---------- Recommended(三卡 + 右箭头) ---------- */
+
+.oa-recommended {
+  margin: 0 8px 4px;
+  height: 206px;
+  flex: 0 0 206px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.055);
+  border-radius: 16px;
+  background: #151719;
+  padding: 4px;
+}
+
+.oa-recommended-label {
+  height: 36px;
+  padding: 10px 8px 0;
+  color: rgb(176, 180, 186);
+  font-size: 12px;
+}
+
+.oa-recommended-viewport {
+  position: relative;
+  height: 160px;
+}
+
+.oa-recommended-strip {
+  display: flex;
+  height: 160px;
+  gap: 4px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+
+.oa-recommended-strip::-webkit-scrollbar {
+  display: none;
+}
+
+/* 白底圆钮,垂直居中贴右 16;三卡 926 宽永远放不进 800 的面板,所以常显。 */
+.oa-recommended-arrow {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  display: flex;
+  width: 32px;
+  height: 32px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #000;
+}
+
+.oa-recommended-card {
+  position: relative;
+  display: block;
+  height: 160px;
+  flex: 0 0 306px;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  border-radius: 12px;
+  padding: 2px;
+  text-align: left;
+}
+
+.oa-recommended-card[data-selected='true'] {
+  border-color: #ff49ce;
+}
+
+.oa-recommended-media {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #24272a;
+  padding: 12px;
+}
+
+.oa-recommended-media video,
+.oa-recommended-media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.7s cubic-bezier(0, 0, 0.2, 1);
+}
+
+
+.oa-recommended-card:hover .oa-recommended-media video,
+.oa-recommended-card:hover .oa-recommended-media img {
+  transform: scale(1.1);
+}
+
+/* 推荐位缺展示素材时的渐变兜底:不露纯黑裸卡。 */
+.oa-recommended-fallback {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      120% 140% at 85% 10%,
+      rgba(255, 73, 206, 0.28) 0%,
+      transparent 55%
+    ),
+    linear-gradient(135deg, #33383f 0%, #1a1c1f 70%);
+}
+
+.oa-recommended-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0) 50%,
+    rgb(72, 84, 97) 90.625%
+  );
+}
+
+.oa-recommended-title {
+  position: relative;
+  display: block;
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+}
+.oa-recommended-copy {
+  position: relative;
+  display: block;
+  margin-top: 4px;
+  overflow: hidden;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---------- 工具条 + 列表 ---------- */
+
+.oa-lower {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0 8px 8px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #151719;
+  padding: 6px;
+}
+
+.oa-model-dialog[data-multi='true'] .oa-lower {
+  margin-top: 8px;
+}
+
+.oa-toolbar {
+  position: relative;
+  z-index: 12;
+  display: flex;
+  height: 50px;
+  flex: 0 0 50px;
+  align-items: center;
+  gap: 2px;
+  padding: 8px 4px;
+}
+
+.oa-chip {
+  display: inline-flex;
+  height: 32px;
+  cursor: pointer;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+  border-radius: 64px;
+  padding: 8px 4px 8px 8px;
+  color: rgb(176, 180, 186);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.oa-chip:hover,
+.oa-chip[data-active='true'] {
+  background: rgba(221, 234, 248, 0.08);
+  color: #fff;
+}
+.oa-chip-all {
+  cursor: default;
+  border-radius: 100px;
+  padding: 8px 10px;
+  background: #fff;
+  color: rgb(17, 17, 19);
+  font-weight: 600;
+}
+.oa-chip-all:hover {
+  background: #fff;
+  color: rgb(17, 17, 19);
+}
+.oa-toolbar-spacer {
+  flex: 1;
+}
+.oa-search-button {
+  gap: 4px;
+  padding: 8px 10px;
+}
+.oa-search {
+  display: flex;
+  width: 120px;
+  height: 26px;
+  align-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  border-radius: 64px;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 4px 4px 4px 8px;
+}
+.oa-search input {
+  width: 100%;
+  min-width: 0;
+  background: transparent;
+  color: #fff;
+  font-size: 12px;
+  outline: none;
+}
+.oa-search input::placeholder {
+  color: rgb(176, 180, 186);
+}
+
+.oa-filter {
+  position: relative;
+}
+.oa-filter-menu {
+  position: absolute;
+  top: 36px;
+  left: 0;
+  z-index: 30;
+  width: 192px;
+  border: 1px solid rgba(255, 255, 255, 0.02);
+  border-radius: 12px;
+  background: rgb(22, 24, 26);
+  padding: 4px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+}
+.oa-filter-option {
+  display: flex;
+  width: 100%;
+  height: 28px;
+  cursor: pointer;
+  align-items: center;
+  gap: 8px;
+  border-radius: 8px;
+  padding: 6px 8px;
+  color: rgb(105, 110, 119);
+  font-size: 12px;
+  font-weight: 500;
+  text-align: left;
+}
+.oa-filter-option:hover,
+.oa-filter-option[data-selected='true'] {
+  background: rgba(221, 234, 248, 0.08);
+  color: #fff;
+}
+.oa-filter-option svg {
+  flex: 0 0 16px;
+}
+
+.oa-list {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: 2px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: none;
+}
+.oa-list::-webkit-scrollbar {
+  display: none;
+}
+
+.oa-model-row {
+  display: flex;
+  width: 100%;
+  flex: 0 0 auto;
+  cursor: pointer;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: rgba(19, 19, 20, 0.4);
+  padding: 8px 12px 8px 8px;
+  text-align: left;
+  transition: background-color 200ms ease-out;
+}
+
+.oa-model-row:hover,
+.oa-model-row[data-selected='true'] {
+  background: rgba(217, 237, 254, 0.15);
+}
+.oa-model-row:disabled {
+  cursor: not-allowed;
+  opacity: 0.43;
+}
+.oa-model-main {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 12px;
+}
+.oa-model-icon {
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border-radius: 12px;
+  /*     —— 比 Model 卡那格(48/.04/8)略亮一档,所以这里覆盖组件默认底色。 */
+  background: rgba(221, 234, 248, 0.08);
+  padding: 10px;
+}
+.oa-auto-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #292c30;
+}
+.oa-checkbox {
+  display: flex;
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.26);
+  border-radius: 4px;
+}
+.oa-checkbox[data-checked='true'] {
+  border-color: #ff49ce;
+  background: #ff49ce;
+}
+.oa-model-copy {
+  min-width: 0;
+  flex: 1;
+}
+.oa-model-name-line {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.oa-model-name {
+  overflow: hidden;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 20px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.oa-model-description {
+  display: block;
+  overflow: hidden;
+  color: rgb(105, 110, 119);
+  font-size: 12px;
+  line-height: 16px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.oa-model-chips {
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 3px;
+}
+.oa-tag {
+  display: inline-flex;
+  height: 20px;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  border-radius: 6px;
+  background: rgba(221, 234, 248, 0.08);
+  padding: 2px 6px;
+  color: rgb(105, 110, 119);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 16px;
+}
+.oa-tag svg {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 16px;
+}
+.oa-flag {
+  display: inline-flex;
+  height: 16px;
+  align-items: center;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 12px;
+}
+.oa-flag-new {
+  background: rgba(34, 255, 153, 0.12);
+  color: rgba(70, 254, 165, 0.83);
+}
+.oa-flag-fast {
+  background: rgba(252, 2, 165, 0.19);
+  color: rgb(255, 130, 219);
+}
+.oa-unavailable {
+  background: #3b3e42;
+  color: #c2c5c9;
+}
+.oa-empty {
+  padding: 44px 0;
+  color: #85898e;
+  font-size: 13px;
+  text-align: center;
+}
+
+
+@container (max-width: 719px) {
+  .oa-model-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .oa-model-main {
+    width: 100%;
+  }
+  .oa-model-chips {
+    padding-left: 56px;
+  }
+  /* 工具条**不能**给 overflow:auto —— 它托着 All providers / All features 的
+     absolute 菜单,一成滚动容器菜单就被裁掉(窄栏时 82+275 也放得下)。 */
+}
+
+/* 2026-10-11 Codex Chrome: the narrow selector is a centered 92vw / 75vh modal. */
+@media (max-width: 767px) {
+  .oa-model-overlay {
+    position: fixed;
+    z-index: 50;
+    backdrop-filter: blur(8px);
+  }
+  .oa-model-dialog {
+    position: fixed;
+    inset: auto;
+    top: 50%;
+    left: 50%;
+    z-index: 50;
+    width: min(92vw, 800px);
+    height: 75vh;
+    max-height: 80dvh;
+    transform: translate(-50%, -50%);
+    font-family: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    outline: none;
+  }
+  .oa-model-header h2 {
+    font-family: inherit;
+    line-height: 24px;
+  }
+  .oa-model-close {
+    color: #b0b4ba;
+  }
+  .oa-lower {
+    background: oklab(0.207719 -0.00187055 -0.00466554 / 0.6);
+  }
+  .oa-model-row {
+    flex-direction: row;
+    align-items: center;
+    background: oklab(0.186041 -0.000962369 -0.00239518 / 0.4);
+  }
+  .oa-model-row[data-selected='true'], .oa-model-row:hover {
+    background: rgba(217, 237, 254, 0.15);
+  }
+  .oa-model-name {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 20px;
+  }
+  .oa-model-description {
+    color: #696e77;
+    font-size: 12px;
+    line-height: 16px;
+    letter-spacing: -0.3px;
+  }
+  .oa-model-header-actions .oa-multi-label {
+    display: none;
+  }
+}

@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
+
+/* Guide pages: use the site palette and a slightly airier list rhythm. */
+body {
+  background-color: var(--background);
+}
+
+.docs a:not([href^='#']) {
+  color: var(--primary);
+}
+
+.docs h2 {
+  font-size: 1.45em;
+}
+
+.docs strong {
+  font-weight: 600;
+}
+
+.docs ul > li {
+  margin-left: 1.1em;
+  line-height: 1.9;
+  list-style: disc;
+}

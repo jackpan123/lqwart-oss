@@ -1,0 +1,48 @@
+{
+  "compilerVersion": "1.0.0",
+  "entries": [
+    {
+      "bindingId": "gpt-image-2-create-image",
+      "publication": "shadow",
+      "reasons": [
+        "PRICING_RULE_UNSUPPORTED"
+      ],
+      "status": "runtime-required"
+    },
+    {
+      "bindingId": "seedance-2-0-create-video",
+      "publication": "shadow",
+      "reasons": [
+        "ADAPTER_DIALECT_MISSING"
+      ],
+      "status": "adapter-required"
+    }
+  ],
+  "issues": [
+    {
+      "code": "PRICING_RULE_UNSUPPORTED",
+      "message": "no pricing rule covers model \"gpt-image-2\" on tool \"create-image\"",
+      "path": "/models/0/bindings/0",
+      "phase": "preflight",
+      "scope": {
+        "bindingId": "gpt-image-2-create-image",
+        "canonicalModelId": "gpt-image-2",
+        "toolId": "create-image"
+      },
+      "severity": "warning"
+    },
+    {
+      "code": "ADAPTER_DIALECT_MISSING",
+      "message": "field \"mode\" is pricingOnly, so this binding has no exact execution mapping yet",
+      "path": "/models/1/bindings/0",
+      "phase": "preflight",
+      "scope": {
+        "bindingId": "seedance-2-0-create-video",
+        "canonicalModelId": "seedance-2.0",
+        "fieldId": "mode",
+        "toolId": "create-video"
+      },
+      "severity": "warning"
+    }
+  ]
+}

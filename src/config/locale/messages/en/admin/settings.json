@@ -1,0 +1,31 @@
+{
+  "title": "Settings",
+  "description": "Values set here are stored in the database. An environment variable with the same name, in upper case, takes precedence.",
+  "save": "Save",
+  "saved": "Settings saved",
+  "tabs": {
+    "general": "General",
+    "auth": "Sign-in",
+    "email": "Email",
+    "storage": "Storage",
+    "ai": "AI",
+    "analytics": "Analytics"
+  },
+  "groups": {
+    "appinfo": "Site",
+    "user_role": "Default role",
+    "credit": "Welcome credits",
+    "email_auth": "Email and password",
+    "google_auth": "Google",
+    "github_auth": "GitHub",
+    "apple_auth": "Apple",
+    "discord_auth": "Discord",
+    "twitter_auth": "X",
+    "resend": "Resend",
+    "r2": "Cloudflare R2",
+    "s3": "S3-compatible storage",
+    "openrouter": "OpenRouter",
+    "google_analytics": "Google Analytics",
+    "cloudflare_analytics": "Cloudflare Web Analytics"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "title": "Credits",
+    "description": "How credits work on this LQW Art deployment."
+  },
+  "title": "Credits",
+  "subtitle": "Every generation on this site is paid with credits. Online purchase is not built into the open-source edition; the people who run this deployment decide how credits are handed out.",
+  "points": {
+    "credits": {
+      "title": "One balance for every tool",
+      "body": "Image, video, audio and Director jobs all draw from the same credit balance. Credits are reserved when a job starts and settled when it finishes; failed jobs are refunded."
+    },
+    "prices": {
+      "title": "Prices set per model",
+      "body": "Administrators set the credit price of each model in the admin console, so costs can track what the AI providers charge."
+    },
+    "keys": {
+      "title": "Ask your administrator",
+      "body": "Need more credits? Contact the administrator of this deployment. Administrators can grant credits from the admin console or with the credits CLI."
+    }
+  },
+  "cta": "Open the studio"
+}

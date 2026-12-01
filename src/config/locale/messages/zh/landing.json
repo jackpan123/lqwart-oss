@@ -1,0 +1,86 @@
+{
+  "nav": {
+    "studio": "工作台",
+    "director": "导演",
+    "pricing": "定价",
+    "blog": "博客",
+    "docs": "文档",
+    "github": "GitHub",
+    "signIn": "登录",
+    "openStudio": "打开工作台",
+    "getStarted": "开始使用",
+    "menu": "打开菜单",
+    "close": "关闭菜单"
+  },
+  "hero": {
+    "eyebrow": "开源 AI 创作工作台",
+    "title": "一句话，到一部完整的片子",
+    "subtitle": "用你选择的模型生成和编辑图片、视频与音频，让角色在每个镜头里保持一致，再交给导演 Agent 完成策划、拍摄与剪辑。",
+    "primary": "打开工作台",
+    "secondary": "在 GitHub 查看"
+  },
+  "features": {
+    "title": "一个工作台，覆盖整条制作流程",
+    "subtitle": "所有工具共用同一个资产库：设计好的角色、生成好的片段，下一步直接就能用。",
+    "items": {
+      "director": {
+        "title": "导演 Agent",
+        "body": "描述一个故事，审阅它给出的方案：剧本、选角、分镜和镜头表。确认后，Agent 会生成、审片，并在多轨时间线上完成剪辑。"
+      },
+      "image": {
+        "title": "图片工具",
+        "body": "文生图与图片编辑，支持超分、换背景、扩图、多视角等，按你配置的供应商路由。"
+      },
+      "video": {
+        "title": "视频工具",
+        "body": "文生视频、图生视频、延长、风格化、重打光、口型与动作同步，花费前先显示按秒计价。"
+      },
+      "audio": {
+        "title": "音频工具",
+        "body": "音乐、配音、音效与音色克隆，直接放进导演时间线。"
+      },
+      "characters": {
+        "title": "角色与世界",
+        "body": "用设定图和版本管理沉淀可复用的角色，并在 3D 世界里取景构图。"
+      },
+      "models": {
+        "title": "自带模型",
+        "body": "内置 fal、OpenRouter、BytePlus、可灵、MiniMax 等适配器。填入你的密钥、选好路由，积分账本保存在你自己的数据库里。"
+      }
+    }
+  },
+  "steps": {
+    "title": "导演项目是怎么跑起来的",
+    "items": {
+      "describe": {
+        "title": "描述",
+        "body": "从一句话、一份剧本或几张参考图开始，选择形式、时长与风格。"
+      },
+      "review": {
+        "title": "审阅方案",
+        "body": "生成之前先改剧本、角色和分镜。每一笔花费都由你确认。"
+      },
+      "export": {
+        "title": "生成并导出",
+        "body": "镜头生成、检查后自动排上时间线。修剪、重拍或加字幕，然后导出。"
+      }
+    }
+  },
+  "cta": {
+    "title": "部署在你自己的基础设施上",
+    "body": "LQW Art 以 Apache License 2.0 开源。部署 Web 应用与平台服务，接上 Postgres 数据库和对象存储，再填入想用的供应商密钥即可。",
+    "primary": "阅读自托管指南",
+    "secondary": "打开工作台"
+  },
+  "footer": {
+    "tagline": "一个开源的 AI 图片、视频、音频与影片创作工作台。",
+    "product": "产品",
+    "resources": "资源",
+    "legal": "法律",
+    "about": "关于",
+    "privacy": "隐私政策",
+    "terms": "服务条款",
+    "license": "以 Apache License 2.0 开源。",
+    "copyright": "© {year} LQW Art 贡献者"
+  }
+}

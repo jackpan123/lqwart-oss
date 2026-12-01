@@ -1,0 +1,28 @@
+---
+title: LQW Art 正式开源
+description: 完整的 LQW Art 创作工作台——包括导演 Agent、生成内核与供应商适配器——以 Apache License 2.0 开源。
+created_at: 2026-11-27
+author_name: LQW Art 贡献者
+author_image: /logo.png
+image: /preview.png
+category: updates
+featured: true
+---
+
+LQW Art 最初是一个托管产品。现在源代码以 Apache License 2.0 公开，任何人都可以运行、研究和扩展它。
+
+## 仓库里有什么
+
+- **Web 工作台**：图片、视频、音频工具，角色与世界，资产库，以及带多轨时间线的导演编辑器。
+- **导演 Agent**：方案规划、剧本与分镜生成、花费确认、镜头生成与审片、时间线装配。
+- **生成内核**：接单、积分预留与结算、派发到供应商以及对账。
+- **供应商适配器**：fal、OpenRouter、BytePlus、可灵、MiniMax 等，以及可配置路由与价格的模型注册表。
+- **平台服务**：API、执行器与视频渲染服务。
+
+## 不包含什么
+
+展示用媒体、第三方目录数据以及托管服务的私有配置不在发布范围内。展示位在你添加自己的媒体之前会显示中性占位图。
+
+## 开始使用
+
+请阅读仓库 `docs/` 目录中的自托管指南。你需要一个 Postgres 数据库、兼容 S3 的对象存储，以及想要使用的供应商的 API 密钥。

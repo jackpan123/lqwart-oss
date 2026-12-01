@@ -1,0 +1,9 @@
+{
+  "slug": "qwen-image-edit",
+  "input": {
+    "prompt": "Change the sky to a pink sunset.",
+    "seed": 42,
+    "image_b64_file": "input.png"
+  },
+  "_note": "image_b64_file 由冒烟脚本读同目录文件转 input.image_b64 内联(生产走 input.image_url);expected.png 待首次部署冒烟后回填(golden 对照基线)"
+}

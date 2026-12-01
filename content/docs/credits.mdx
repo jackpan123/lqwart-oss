@@ -1,0 +1,34 @@
+---
+title: Credits
+description: What a generation costs, what happens when one fails, and where credits come from.
+---
+
+## What credits are
+
+Every generation costs a number of credits. The price depends on the model and the settings you choose: resolution, duration, number of results and extras such as audio. Tools always show the price before you start, and that price is what you pay.
+
+## Balance, held and available
+
+**Settings → Credits** shows three figures:
+
+- **Balance**: all unexpired credits you own.
+- **Held**: credits reserved for jobs that are still running.
+- **Available**: balance minus held. This is what you can spend on new jobs.
+
+## When a job fails
+
+Starting a job puts its credits on hold. If the job succeeds, the hold becomes a charge. If it fails because the model provider refused the request, was unavailable, timed out or flagged the result, the hold is released and the credits are available again. You do not need to ask for this. The **Credits** page lists every hold and charge, so you can see exactly what happened.
+
+## Where credits come from
+
+This build has no shop or subscriptions. Credits are added by the people who run the site:
+
+- **Welcome credits**: if the site has them switched on, every new account starts with a small grant.
+- **Granted by an administrator**: operators can add credits to any account from the admin console.
+- **Workspaces**: members can move credits between their personal balance and a shared workspace pool.
+
+Each grant can have an expiry date. Credits that expire soonest are spent first, and expired credits disappear from your balance.
+
+## For site operators
+
+Grant credits under **Admin → Users → Add credits**. Welcome credits are configured under **Admin → Settings → General**. What each model costs is part of the provider catalog in the database; see the self-hosting guide in the repository for how to change prices.

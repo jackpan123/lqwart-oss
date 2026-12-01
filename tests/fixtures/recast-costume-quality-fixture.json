@@ -1,0 +1,141 @@
+{
+  "source": "Sanitized representative EP1 recast costume evidence from data/ops/2026-10-20-ep1-recasting/upstream-cost-and-tears-audit-20261021.json; no secrets or paid calls.",
+  "identity": {
+    "description": "25岁成年女性，浅栗色长发、浓眉大眼、小巧高挺鼻、白皙小脸；留洋归来，憔悴但坚韧。声音自然成年、清晰、有克制的情绪，不能幼态。",
+    "styleBrief": "以所附豆包视频中的成年女主为人物审美方向：25岁成年中国女性，浅栗色长发，精致协调的小脸，清晰流畅的鼻梁和侧脸线条，柔和细腻且有自然纹理的皮肤，明亮有神的眼睛，商业电影女主的吸引力。保留成年人气质和坚韧克制的神态，不幼态、不浓妆、不僵硬网红脸、不刻意老化或粗糙憔悴。衣着按剧本为系腰带驼色风衣；另一个造型为不透明圆领及膝奶油白连衣裙，同一张脸。参考中的地面、汽车、制服手臂、受压动作只是视频环境，不复制到中性定妆照；中性定妆不流泪。"
+  },
+  "activeCostume": {
+    "key": "dress",
+    "description": "脱下风衣后，奶油白不透明连衣裙，圆领及膝，普通正式着装；同一成年女性。",
+    "prompt": "Photorealistic Chinese live-action political suspense drama. Natural skin texture, restrained cinematic lighting, realistic anatomy. Neutral reference sheet of the SAME adult person, front portrait, three-quarter portrait and full body. No text or watermark. Use the supplied portrait to preserve the exact face and light chestnut long hair. Age 25. Wearing an opaque cream knee-length dress, ordinary round neckline, no coat. Calm guarded expression. No tears on this neutral costume reference."
+  },
+  "rawDefectNotes": {
+    "multiView": "Inconsistent across views: front and three-quarter close-ups have tear tracks, while profile and full-body views do not.",
+    "referenceStyle": "The front and three-quarter close-ups have visible tears on the cheeks, directly violating the owner constraint of no tears in neutral reference shots.",
+    "wardrobe": "The side view shows a dark uniform and car background instead of the cream dress."
+  },
+  "checksPass": {
+    "age": { "result": "pass", "notes": "same adult age" },
+    "referenceStyle": { "result": "pass", "notes": "matches selected face aesthetic" },
+    "presence": { "result": "pass", "notes": "calm natural presence" },
+    "identity": { "result": "pass", "notes": "same selected face" },
+    "multiView": { "result": "pass", "notes": "all views show the same person" },
+    "physique": { "result": "pass", "notes": "natural adult proportions" },
+    "wardrobe": { "result": "pass", "notes": "active cream dress only" }
+  },
+  "viewPass": {
+    "visible": true,
+    "dryCheeks": { "result": "pass", "notes": "dry clean cheeks and eyes" },
+    "activeWardrobe": { "result": "pass", "notes": "cream dress only" },
+    "plainBackground": { "result": "pass", "notes": "plain seamless studio background" },
+    "identity": { "result": "pass", "notes": "same selected adult face" }
+  },
+  "legacyCostumeReport": {
+    "accessedMedia": true,
+    "checks": {
+      "age": { "result": "pass", "notes": "same adult age" },
+      "referenceStyle": {
+        "result": "fail",
+        "notes": "The three-quarter view shows visible tears on the cheek, violating the explicit constraint of no tears in neutral character sheets."
+      },
+      "presence": { "result": "pass", "notes": "calm natural presence" },
+      "identity": { "result": "pass", "notes": "same selected face" },
+      "multiView": { "result": "pass", "notes": "all views show the same person" },
+      "physique": { "result": "pass", "notes": "natural adult proportions" },
+      "wardrobe": { "result": "pass", "notes": "active cream dress only" }
+    },
+    "score": 5,
+    "summary": "Legacy review without per-view evidence; kept for compatibility."
+  },
+  "highScoreMissedTearsReport": {
+    "accessedMedia": true,
+    "checks": {
+      "age": { "result": "pass", "notes": "same adult age" },
+      "referenceStyle": { "result": "pass", "notes": "face aesthetic matches" },
+      "presence": { "result": "pass", "notes": "calm natural presence" },
+      "identity": { "result": "pass", "notes": "same selected face" },
+      "multiView": { "result": "pass", "notes": "all views show the same person" },
+      "physique": { "result": "pass", "notes": "natural adult proportions" },
+      "wardrobe": { "result": "pass", "notes": "cream dress only" }
+    },
+    "views": {
+      "front": {
+        "visible": true,
+        "dryCheeks": { "result": "pass", "notes": "dry cheeks" },
+        "activeWardrobe": { "result": "pass", "notes": "cream dress only" },
+        "plainBackground": { "result": "pass", "notes": "plain background" },
+        "identity": { "result": "pass", "notes": "same face" }
+      },
+      "threeQuarter": {
+        "visible": true,
+        "dryCheeks": {
+          "result": "fail",
+          "notes": "visible tear streaks on the three-quarter cheek"
+        },
+        "activeWardrobe": { "result": "pass", "notes": "cream dress only" },
+        "plainBackground": { "result": "pass", "notes": "plain background" },
+        "identity": { "result": "pass", "notes": "same face" }
+      },
+      "side": {
+        "visible": true,
+        "dryCheeks": { "result": "pass", "notes": "dry cheeks" },
+        "activeWardrobe": { "result": "pass", "notes": "cream dress only" },
+        "plainBackground": { "result": "pass", "notes": "plain background" },
+        "identity": { "result": "pass", "notes": "same face" }
+      },
+      "fullBody": {
+        "visible": true,
+        "dryCheeks": { "result": "pass", "notes": "dry cheeks" },
+        "activeWardrobe": { "result": "pass", "notes": "cream dress only" },
+        "plainBackground": { "result": "pass", "notes": "plain background" },
+        "identity": { "result": "pass", "notes": "same face" }
+      }
+    },
+    "score": 10,
+    "summary": "High holistic score despite a failed three-quarter objective check."
+  },
+  "missingSideReport": {
+    "accessedMedia": true,
+    "checks": {
+      "age": { "result": "pass", "notes": "same adult age" },
+      "referenceStyle": { "result": "pass", "notes": "face aesthetic matches" },
+      "presence": { "result": "pass", "notes": "calm natural presence" },
+      "identity": { "result": "pass", "notes": "same selected face" },
+      "multiView": { "result": "pass", "notes": "same person" },
+      "physique": { "result": "pass", "notes": "natural adult proportions" },
+      "wardrobe": { "result": "pass", "notes": "cream dress only" }
+    },
+    "views": {
+      "front": {
+        "visible": true,
+        "dryCheeks": { "result": "pass", "notes": "dry cheeks" },
+        "activeWardrobe": { "result": "pass", "notes": "cream dress only" },
+        "plainBackground": { "result": "pass", "notes": "plain background" },
+        "identity": { "result": "pass", "notes": "same face" }
+      },
+      "threeQuarter": {
+        "visible": true,
+        "dryCheeks": { "result": "pass", "notes": "dry cheeks" },
+        "activeWardrobe": { "result": "pass", "notes": "cream dress only" },
+        "plainBackground": { "result": "pass", "notes": "plain background" },
+        "identity": { "result": "pass", "notes": "same face" }
+      },
+      "side": {
+        "visible": false,
+        "dryCheeks": { "result": "unknown", "notes": "side view not visible" },
+        "activeWardrobe": { "result": "unknown", "notes": "side view not visible" },
+        "plainBackground": { "result": "unknown", "notes": "side view not visible" },
+        "identity": { "result": "unknown", "notes": "side view not visible" }
+      },
+      "fullBody": {
+        "visible": true,
+        "dryCheeks": { "result": "pass", "notes": "dry cheeks" },
+        "activeWardrobe": { "result": "pass", "notes": "cream dress only" },
+        "plainBackground": { "result": "pass", "notes": "plain background" },
+        "identity": { "result": "pass", "notes": "same face" }
+      }
+    },
+    "score": 9,
+    "summary": "The required side view is not visible; evidence is incomplete."
+  }
+}

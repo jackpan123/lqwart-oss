@@ -1,0 +1,27 @@
+{
+  "title": "Roles",
+  "not_found": "This role no longer exists.",
+  "columns": {
+    "name": "Key",
+    "title": "Name",
+    "description": "What it is for",
+    "status": "Status",
+    "created": "Created",
+    "actions": ""
+  },
+  "actions": {
+    "edit": "Rename or describe",
+    "permissions": "Choose permissions"
+  },
+  "edit": {
+    "title": "Edit role",
+    "submit": "Save role",
+    "saved": "Role saved"
+  },
+  "permissions_form": {
+    "title": "Role permissions",
+    "field": "Permissions",
+    "submit": "Save permissions",
+    "saved": "Permissions saved"
+  }
+}

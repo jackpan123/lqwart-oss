@@ -1,0 +1,38 @@
+{
+  "fields": {
+    "cover": "封面",
+    "name": "名称",
+    "prompt": "提示词",
+    "resource_type": "类型",
+    "tool": "工具",
+    "status": "状态",
+    "sort_order": "排序",
+    "source": "来源",
+    "video_url": "视频地址（media.this site）",
+    "updated_at": "更新时间",
+    "confirm": "输入 DELETE 确认"
+  },
+  "list": {
+    "title": "模板",
+    "crumbs": { "admin": "管理后台", "templates": "模板" },
+    "buttons": { "add": "新增模板", "edit": "编辑", "delete": "删除" },
+    "filters": { "all": "全部" }
+  },
+  "edit": {
+    "title": "编辑模板",
+    "crumbs": { "admin": "管理后台", "templates": "模板", "edit": "编辑" },
+    "buttons": { "submit": "保存" }
+  },
+  "delete": {
+    "title": "删除模板",
+    "crumbs": { "admin": "管理后台", "templates": "模板", "delete": "删除" },
+    "buttons": { "submit": "永久删除" },
+    "tip": "删除只会移除这条记录，媒体文件仍留在 R2。若只想临时下架而不删除，请把状态改为 hidden。"
+  },
+  "add": {
+    "title": "新增模板",
+    "crumbs": { "admin": "管理后台", "templates": "模板", "add": "新增" },
+    "buttons": { "submit": "创建" },
+    "tip": "手工模板必须引用已经在 media.this site 上的媒体文件。"
+  }
+}

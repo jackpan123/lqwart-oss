@@ -1,0 +1,12 @@
+{
+  "title": "帮助中心",
+  "pages": [
+    "index",
+    "getting-started",
+    "tools-overview",
+    "credits",
+    "account",
+    "content-policy",
+    "faq"
+  ]
+}

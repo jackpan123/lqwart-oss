@@ -1,0 +1,50 @@
+{
+  "title": "Users",
+  "not_found": "This user no longer exists.",
+  "search": {
+    "label": "Email",
+    "placeholder": "Find by email, press Enter"
+  },
+  "columns": {
+    "id": "ID",
+    "name": "Name",
+    "avatar": "Avatar",
+    "email": "Email",
+    "roles": "Roles",
+    "verified": "Verified",
+    "credits": "Credits",
+    "created": "Joined",
+    "ip": "Sign-up IP",
+    "locale": "Language",
+    "source": "Came from",
+    "actions": ""
+  },
+  "actions": {
+    "edit": "Edit profile",
+    "roles": "Change roles",
+    "credits": "Add credits"
+  },
+  "edit": {
+    "title": "Edit user",
+    "submit": "Save profile",
+    "saved": "Profile saved"
+  },
+  "roles_form": {
+    "title": "User roles",
+    "field": "Roles",
+    "submit": "Save roles",
+    "saved": "Roles saved",
+    "invalid": "One of the chosen roles does not exist."
+  },
+  "grant": {
+    "title": "Add credits",
+    "amount": "Credits to add",
+    "days": "Valid for (days)",
+    "days_hint": "Leave 0 for credits that never expire.",
+    "note": "Ledger note",
+    "note_placeholder": "Added by an admin",
+    "submit": "Add credits",
+    "granted": "Credits added",
+    "positive": "Enter a whole number above zero."
+  }
+}

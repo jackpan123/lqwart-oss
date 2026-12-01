@@ -1,0 +1,65 @@
+{
+  "fields": {
+    "transaction_no": "交易单号",
+    "description": "描述",
+    "type": "类型",
+    "scene": "场景",
+    "credits": "积分",
+    "expires_at": "过期时间",
+    "created_at": "创建时间",
+    "action": "操作"
+  },
+  "summary": {
+    "available": {
+      "title": "可用",
+      "description": "总额减去冻结，当前可用于发起生成"
+    },
+    "balance": {
+      "title": "总额",
+      "description": "有效授予积分总和"
+    },
+    "held": {
+      "title": "冻结中",
+      "description": "生成中任务临时冻结的积分"
+    }
+  },
+  "reservations": {
+    "title": "近期生成记录",
+    "empty": "暂无生成记录",
+    "fields": {
+      "id": "冻结单号",
+      "job": "任务",
+      "credits": "积分",
+      "state": "状态",
+      "created_at": "创建时间"
+    }
+  },
+  "list": {
+    "title": "积分记录",
+    "tabs": {
+      "all": "全部",
+      "spent": "支出",
+      "granted": "授予",
+      "refunded": "退回"
+    },
+    "fields": {
+      "time": "时间",
+      "type": "类型",
+      "name": "名称",
+      "credits": "积分"
+    },
+    "kinds": {
+      "spent": "支出",
+      "granted": "授予",
+      "refunded": "退回"
+    },
+    "older": "更早 →",
+    "empty": "暂无积分流水"
+  },
+  "view": {
+    "title": "积分余额",
+    "buttons": {
+      "purchase": "如何获取积分"
+    }
+  }
+}

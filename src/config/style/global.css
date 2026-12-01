@@ -1,0 +1,116 @@
+@import 'tailwindcss';
+@import './theme.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@plugin 'tailwindcss-animate';
+
+/* Inter (Latin subset, SIL OFL 1.1) is self-hosted from public/fonts for the creation tools. */
+@font-face {
+  font-family: 'Suite Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-latin.woff2') format('woff2');
+}
+
+/* Metric-matched Arial so text does not reflow when Inter arrives. */
+@font-face {
+  font-family: 'Suite Inter Fallback';
+  src: local('Arial');
+  ascent-override: 90.44%;
+  descent-override: 22.52%;
+  line-gap-override: 0%;
+  size-adjust: 107.12%;
+}
+
+.suite-typography {
+  font-family: 'Suite Inter', 'Suite Inter Fallback';
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  }
+
+  /*
+   * Form controls get their defaults inside the base layer on purpose: an
+   * unlayered rule would outrank every Tailwind utility and silently override
+   * border-*, outline-* and cursor-* classes on these elements.
+   */
+  input,
+  select,
+  textarea {
+    @apply border-border outline-ring/50 bg-background;
+  }
+
+  button {
+    @apply border-border outline-ring/50 cursor-pointer;
+  }
+}
+
+.container {
+  @apply mx-auto max-w-7xl px-4 md:px-8;
+}
+
+/* Scrollable without a visible scrollbar. */
+.scrollbar-hide {
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+pre {
+  @apply px-4;
+}
+
+.docs th,
+.docs td {
+  @apply border-border border p-3;
+}
+
+/* The theme toggle animates its own circular reveal; disable the default cross-fade. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    /* Delays go too: with fill-mode both, a delay would hold elements invisible, then pop them in. */
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/*
+ * TipTap prompt editor (shared/blocks/image-suite/prompt-editor.tsx). The
+ * placeholder is a pseudo-element on the empty first paragraph, so Tailwind's
+ * placeholder: variant does not reach it. float + zero height keep it from
+ * taking up space.
+ */
+.tiptap p.is-editor-empty:first-child::before {
+  content: attr(data-placeholder);
+  color: #696e77;
+  float: left;
+  height: 0;
+  pointer-events: none;
+}

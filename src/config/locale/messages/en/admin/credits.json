@@ -1,0 +1,20 @@
+{
+  "title": "Credit ledger",
+  "tabs": {
+    "all": "All entries",
+    "grant": "Grants",
+    "consume": "Usage"
+  },
+  "columns": {
+    "transaction": "Entry",
+    "user": "User",
+    "amount": "Change",
+    "remaining": "Left in grant",
+    "type": "Kind",
+    "scene": "Source",
+    "note": "Note",
+    "created": "When",
+    "expires": "Expires",
+    "metadata": "Details"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "角色",
+  "not_found": "该角色已不存在。",
+  "columns": {
+    "name": "标识",
+    "title": "名称",
+    "description": "用途",
+    "status": "状态",
+    "created": "创建时间",
+    "actions": ""
+  },
+  "actions": {
+    "edit": "修改名称与说明",
+    "permissions": "配置权限"
+  },
+  "edit": {
+    "title": "编辑角色",
+    "submit": "保存角色",
+    "saved": "角色已保存"
+  },
+  "permissions_form": {
+    "title": "角色权限",
+    "field": "权限",
+    "submit": "保存权限",
+    "saved": "权限已保存"
+  }
+}

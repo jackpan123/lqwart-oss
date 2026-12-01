@@ -1,0 +1,272 @@
+[
+  {
+    "code": "era_category",
+    "name": "时代",
+    "names": {
+      "en": "Era",
+      "zh": "时代"
+    },
+    "options": [
+      {
+        "code": "modern",
+        "name": "现代",
+        "names": {
+          "en": "Modern",
+          "zh": "现代"
+        }
+      },
+      {
+        "code": "ancient",
+        "name": "古代",
+        "names": {
+          "en": "Historical",
+          "zh": "古代"
+        }
+      },
+      {
+        "code": "fictional",
+        "name": "架空",
+        "names": {
+          "en": "Fictional",
+          "zh": "架空"
+        }
+      }
+    ]
+  },
+  {
+    "code": "gender",
+    "name": "性别",
+    "names": {
+      "en": "Gender",
+      "zh": "性别"
+    },
+    "options": [
+      {
+        "code": "female",
+        "name": "女",
+        "names": {
+          "en": "Female",
+          "zh": "女"
+        }
+      },
+      {
+        "code": "male",
+        "name": "男",
+        "names": {
+          "en": "Male",
+          "zh": "男"
+        }
+      },
+      {
+        "code": "other",
+        "name": "其他",
+        "names": {
+          "en": "Other",
+          "zh": "其他"
+        }
+      }
+    ]
+  },
+  {
+    "code": "age_group",
+    "name": "年龄段",
+    "names": {
+      "en": "Age",
+      "zh": "年龄段"
+    },
+    "options": [
+      {
+        "code": "child",
+        "name": "儿童",
+        "names": {
+          "en": "Child",
+          "zh": "儿童"
+        }
+      },
+      {
+        "code": "teen",
+        "name": "少年",
+        "names": {
+          "en": "Teen",
+          "zh": "少年"
+        }
+      },
+      {
+        "code": "young_adult",
+        "name": "青年",
+        "names": {
+          "en": "Young adult",
+          "zh": "青年"
+        }
+      },
+      {
+        "code": "adult",
+        "name": "中年",
+        "names": {
+          "en": "Adult",
+          "zh": "中年"
+        }
+      },
+      {
+        "code": "senior",
+        "name": "老年",
+        "names": {
+          "en": "Senior",
+          "zh": "老年"
+        }
+      }
+    ]
+  },
+  {
+    "code": "species",
+    "name": "物种",
+    "names": {
+      "en": "Species",
+      "zh": "物种"
+    },
+    "options": [
+      {
+        "code": "human",
+        "name": "人类",
+        "names": {
+          "en": "Human",
+          "zh": "人类"
+        }
+      },
+      {
+        "code": "animal",
+        "name": "动物",
+        "names": {
+          "en": "Animal",
+          "zh": "动物"
+        }
+      },
+      {
+        "code": "creature",
+        "name": "奇幻生物",
+        "names": {
+          "en": "Creature",
+          "zh": "奇幻生物"
+        }
+      }
+    ]
+  },
+  {
+    "code": "body_type",
+    "name": "体型",
+    "names": {
+      "en": "Build",
+      "zh": "体型"
+    },
+    "options": [
+      {
+        "code": "slim",
+        "name": "纤细",
+        "names": {
+          "en": "Slim",
+          "zh": "纤细"
+        }
+      },
+      {
+        "code": "average",
+        "name": "匀称",
+        "names": {
+          "en": "Average",
+          "zh": "匀称"
+        }
+      },
+      {
+        "code": "athletic",
+        "name": "健壮",
+        "names": {
+          "en": "Athletic",
+          "zh": "健壮"
+        }
+      },
+      {
+        "code": "heavy",
+        "name": "丰满",
+        "names": {
+          "en": "Heavy",
+          "zh": "丰满"
+        }
+      }
+    ]
+  },
+  {
+    "code": "hair_length",
+    "name": "发长",
+    "names": {
+      "en": "Hair length",
+      "zh": "发长"
+    },
+    "options": [
+      {
+        "code": "short",
+        "name": "短发",
+        "names": {
+          "en": "Short",
+          "zh": "短发"
+        }
+      },
+      {
+        "code": "medium",
+        "name": "中长发",
+        "names": {
+          "en": "Medium",
+          "zh": "中长发"
+        }
+      },
+      {
+        "code": "long",
+        "name": "长发",
+        "names": {
+          "en": "Long",
+          "zh": "长发"
+        }
+      }
+    ]
+  },
+  {
+    "code": "temperament",
+    "name": "气质",
+    "names": {
+      "en": "Temperament",
+      "zh": "气质"
+    },
+    "options": [
+      {
+        "code": "cheerful",
+        "name": "开朗",
+        "names": {
+          "en": "Cheerful",
+          "zh": "开朗"
+        }
+      },
+      {
+        "code": "calm",
+        "name": "沉稳",
+        "names": {
+          "en": "Calm",
+          "zh": "沉稳"
+        }
+      },
+      {
+        "code": "serious",
+        "name": "严肃",
+        "names": {
+          "en": "Serious",
+          "zh": "严肃"
+        }
+      },
+      {
+        "code": "mysterious",
+        "name": "神秘",
+        "names": {
+          "en": "Mysterious",
+          "zh": "神秘"
+        }
+      }
+    ]
+  }
+]

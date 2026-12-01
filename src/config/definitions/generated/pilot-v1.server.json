@@ -1,0 +1,2654 @@
+{
+  "artifactHash": "ad14fa410df8fdac07daeb18fa709481e7d04cb9ef4ddef116ef41948340e2e1",
+  "client": {
+    "publicBindings": [],
+    "shadowBindings": [
+      "gpt-image-2-create-image",
+      "seedance-2-0-create-video"
+    ],
+    "tools": [
+      {
+        "models": [
+          {
+            "binding": {
+              "bindingId": "gpt-image-2-create-image",
+              "capabilityRules": [
+                {
+                  "capability": "image.i2i",
+                  "when": {
+                    "left": {
+                      "fieldId": "visualReferences",
+                      "kind": "count"
+                    },
+                    "op": "gt",
+                    "right": {
+                      "kind": "literal",
+                      "value": 0
+                    }
+                  }
+                },
+                {
+                  "capability": "image.t2i"
+                }
+              ],
+              "command": {
+                "bindings": [
+                  {
+                    "expression": {
+                      "op": "literal",
+                      "value": "create-image"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "tool"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "prompt",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "prompt"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "aspectRatio",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "aspectRatio"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "imageCount",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "imageCount"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "quality",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "quality"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "outputFormat",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "outputFormat"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "autoEnhancePrompt",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "autoEnhancePrompt"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "visualReferences",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "visualReferences"
+                  },
+                  {
+                    "expression": {
+                      "op": "if",
+                      "then": {
+                        "fieldId": "visualReferences",
+                        "op": "field"
+                      },
+                      "when": {
+                        "left": {
+                          "fieldId": "visualReferences",
+                          "kind": "count"
+                        },
+                        "op": "gt",
+                        "right": {
+                          "kind": "literal",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "omitIfUndefined": true,
+                    "target": "imageUrls"
+                  }
+                ],
+                "drop": [],
+                "passthroughUnknown": true
+              },
+              "fieldIds": [
+                "prompt",
+                "visualReferences",
+                "aspectRatio",
+                "imageCount",
+                "quality",
+                "outputFormat",
+                "autoEnhancePrompt"
+              ],
+              "pricingDimensions": [
+                {
+                  "dimensionId": "imageCount",
+                  "fieldId": "imageCount",
+                  "unit": "image"
+                },
+                {
+                  "dimensionId": "quality",
+                  "fieldId": "quality",
+                  "unit": "job"
+                }
+              ],
+              "toolId": "create-image"
+            },
+            "compatibility": "runtime-required",
+            "definition": {
+              "bindings": [
+                {
+                  "bindingId": "gpt-image-2-create-image",
+                  "capabilityRules": [
+                    {
+                      "capability": "image.i2i",
+                      "when": {
+                        "left": {
+                          "fieldId": "visualReferences",
+                          "kind": "count"
+                        },
+                        "op": "gt",
+                        "right": {
+                          "kind": "literal",
+                          "value": 0
+                        }
+                      }
+                    },
+                    {
+                      "capability": "image.t2i"
+                    }
+                  ],
+                  "command": {
+                    "bindings": [
+                      {
+                        "expression": {
+                          "op": "literal",
+                          "value": "create-image"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "tool"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "prompt",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "prompt"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "aspectRatio",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "aspectRatio"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "imageCount",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "imageCount"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "quality",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "quality"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "outputFormat",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "outputFormat"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "autoEnhancePrompt",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "autoEnhancePrompt"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "visualReferences",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "visualReferences"
+                      },
+                      {
+                        "expression": {
+                          "op": "if",
+                          "then": {
+                            "fieldId": "visualReferences",
+                            "op": "field"
+                          },
+                          "when": {
+                            "left": {
+                              "fieldId": "visualReferences",
+                              "kind": "count"
+                            },
+                            "op": "gt",
+                            "right": {
+                              "kind": "literal",
+                              "value": 0
+                            }
+                          }
+                        },
+                        "omitIfUndefined": true,
+                        "target": "imageUrls"
+                      }
+                    ],
+                    "drop": [],
+                    "passthroughUnknown": true
+                  },
+                  "fieldIds": [
+                    "prompt",
+                    "visualReferences",
+                    "aspectRatio",
+                    "imageCount",
+                    "quality",
+                    "outputFormat",
+                    "autoEnhancePrompt"
+                  ],
+                  "pricingDimensions": [
+                    {
+                      "dimensionId": "imageCount",
+                      "fieldId": "imageCount",
+                      "unit": "image"
+                    },
+                    {
+                      "dimensionId": "quality",
+                      "fieldId": "quality",
+                      "unit": "job"
+                    }
+                  ],
+                  "toolId": "create-image"
+                }
+              ],
+              "canonicalModelId": "gpt-image-2",
+              "capabilities": [
+                "image.t2i",
+                "image.i2i"
+              ],
+              "definitionVersion": "2026-08-20",
+              "display": {
+                "badges": [
+                  "Reference"
+                ],
+                "description": "OpenAI's next-gen image model",
+                "flags": [
+                  "New"
+                ],
+                "iconKey": "openai",
+                "name": "GPT Image 2",
+                "order": 0
+              },
+              "mediaType": "image",
+              "modelValues": {},
+              "optionSets": {},
+              "referenceSlugs": [
+                "gpt-image-2"
+              ]
+            }
+          }
+        ],
+        "pricingRules": [],
+        "tool": {
+          "capabilities": [
+            "image.t2i",
+            "image.i2i"
+          ],
+          "definitionVersion": "2026-08-20",
+          "fields": [
+            {
+              "defaultValue": "",
+              "fallbackRendererKey": "prompt-textarea",
+              "id": "prompt",
+              "kind": "prompt",
+              "label": "Prompt",
+              "maxLength": 20000,
+              "minLength": 0,
+              "paramKey": "prompt",
+              "pricingOnly": false,
+              "rendererKey": "prompt-textarea",
+              "resetPolicy": "retain",
+              "retainWhenHidden": true
+            },
+            {
+              "accept": [
+                "image/*"
+              ],
+              "defaultValue": [],
+              "fallbackRendererKey": "media-upload",
+              "id": "visualReferences",
+              "kind": "media",
+              "label": "Add visual references",
+              "maxItemBytes": 52428800,
+              "maxItems": 16,
+              "maxTotalBytes": 52428800,
+              "minItems": 0,
+              "paramKey": "visualReferences",
+              "pricingOnly": false,
+              "rendererKey": "media-upload",
+              "resetPolicy": "clear",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": "1:1",
+              "fallbackRendererKey": "choice-select",
+              "id": "aspectRatio",
+              "kind": "choice",
+              "label": "Aspect ratio",
+              "options": [
+                {
+                  "id": "ratio-9-21",
+                  "label": "9:21",
+                  "value": "9:21"
+                },
+                {
+                  "id": "ratio-9-16",
+                  "label": "9:16",
+                  "value": "9:16"
+                },
+                {
+                  "id": "ratio-2-3",
+                  "label": "2:3",
+                  "value": "2:3"
+                },
+                {
+                  "id": "ratio-3-4",
+                  "label": "3:4",
+                  "value": "3:4"
+                },
+                {
+                  "id": "ratio-4-5",
+                  "label": "4:5",
+                  "value": "4:5"
+                },
+                {
+                  "id": "ratio-1-1",
+                  "label": "1:1",
+                  "value": "1:1"
+                },
+                {
+                  "id": "ratio-5-4",
+                  "label": "5:4",
+                  "value": "5:4"
+                },
+                {
+                  "id": "ratio-4-3",
+                  "label": "4:3",
+                  "value": "4:3"
+                },
+                {
+                  "id": "ratio-3-2",
+                  "label": "3:2",
+                  "value": "3:2"
+                },
+                {
+                  "id": "ratio-16-9",
+                  "label": "16:9",
+                  "value": "16:9"
+                },
+                {
+                  "id": "ratio-21-9",
+                  "label": "21:9",
+                  "value": "21:9"
+                }
+              ],
+              "paramKey": "aspectRatio",
+              "pricingOnly": false,
+              "rendererKey": "choice-segmented",
+              "resetPolicy": "default",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": 1,
+              "fallbackRendererKey": "number-range",
+              "id": "imageCount",
+              "kind": "number",
+              "label": "Number of images",
+              "max": 8,
+              "min": 1,
+              "paramKey": "imageCount",
+              "pricingOnly": false,
+              "rendererKey": "number-range",
+              "resetPolicy": "default",
+              "retainWhenHidden": true,
+              "step": 1,
+              "unit": "image"
+            },
+            {
+              "defaultValue": "auto",
+              "fallbackRendererKey": "choice-select",
+              "id": "quality",
+              "kind": "choice",
+              "label": "Quality",
+              "options": [
+                {
+                  "id": "quality-auto",
+                  "label": "Auto",
+                  "value": "auto"
+                },
+                {
+                  "id": "quality-low",
+                  "label": "Low",
+                  "value": "low"
+                },
+                {
+                  "id": "quality-medium",
+                  "label": "Medium",
+                  "value": "medium"
+                },
+                {
+                  "id": "quality-high",
+                  "label": "High",
+                  "value": "high"
+                }
+              ],
+              "paramKey": "quality",
+              "pricingOnly": false,
+              "rendererKey": "choice-segmented",
+              "resetPolicy": "default",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": "png",
+              "fallbackRendererKey": "choice-select",
+              "id": "outputFormat",
+              "kind": "choice",
+              "label": "Output format",
+              "options": [
+                {
+                  "id": "format-png",
+                  "label": "PNG",
+                  "value": "png"
+                },
+                {
+                  "id": "format-jpeg",
+                  "label": "JPEG",
+                  "value": "jpeg"
+                },
+                {
+                  "id": "format-webp",
+                  "label": "WEBP",
+                  "value": "webp"
+                }
+              ],
+              "paramKey": "outputFormat",
+              "pricingOnly": false,
+              "rendererKey": "choice-select",
+              "resetPolicy": "default",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": true,
+              "fallbackRendererKey": "boolean-switch",
+              "id": "autoEnhancePrompt",
+              "kind": "boolean",
+              "label": "Auto polish",
+              "paramKey": "autoEnhancePrompt",
+              "pricingOnly": false,
+              "rendererKey": "boolean-switch",
+              "resetPolicy": "default",
+              "retainWhenHidden": true
+            }
+          ],
+          "layout": {
+            "sections": [
+              {
+                "fieldIds": [
+                  "visualReferences",
+                  "prompt"
+                ],
+                "id": "composer",
+                "slot": "left-rail"
+              },
+              {
+                "fieldIds": [
+                  "aspectRatio",
+                  "imageCount",
+                  "quality",
+                  "outputFormat",
+                  "autoEnhancePrompt"
+                ],
+                "id": "output",
+                "slot": "output-popover"
+              }
+            ],
+            "shell": "image-workbench-v1"
+          },
+          "rendererKeys": [
+            "prompt-textarea",
+            "media-upload",
+            "choice-segmented",
+            "choice-select",
+            "number-range",
+            "boolean-switch"
+          ],
+          "route": {
+            "compatibilitySlugs": [],
+            "family": "suite",
+            "modelSegment": true,
+            "slug": "create-image"
+          },
+          "selector": {
+            "defaultModelRef": "gpt-image-2",
+            "selectorId": "create-image-model",
+            "virtualModels": [
+              "auto"
+            ]
+          },
+          "title": "Create Image",
+          "toolId": "create-image"
+        }
+      },
+      {
+        "models": [
+          {
+            "binding": {
+              "bindingId": "seedance-2-0-create-video",
+              "capabilityRules": [
+                {
+                  "capability": "video.t2v"
+                }
+              ],
+              "command": {
+                "bindings": [
+                  {
+                    "expression": {
+                      "op": "literal",
+                      "value": "create-video"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "tool"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "prompt",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "prompt"
+                  },
+                  {
+                    "expression": {
+                      "op": "allowed-or-first",
+                      "optionSet": "durations",
+                      "value": {
+                        "fieldId": "duration",
+                        "op": "field"
+                      }
+                    },
+                    "omitIfUndefined": false,
+                    "target": "duration"
+                  },
+                  {
+                    "expression": {
+                      "op": "allowed-or-first",
+                      "optionSet": "resolutions",
+                      "value": {
+                        "fieldId": "resolution",
+                        "op": "field"
+                      }
+                    },
+                    "omitIfUndefined": false,
+                    "target": "resolution"
+                  },
+                  {
+                    "expression": {
+                      "op": "allowed-or-omit",
+                      "optionSet": "aspectRatios",
+                      "value": {
+                        "fieldId": "aspectRatio",
+                        "op": "field"
+                      }
+                    },
+                    "omitIfUndefined": true,
+                    "target": "aspectRatio"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "generateAudio",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "generateAudio"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "generateAudio",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "generate_audio"
+                  },
+                  {
+                    "expression": {
+                      "op": "if",
+                      "then": {
+                        "fieldId": "visualReferences",
+                        "op": "field"
+                      },
+                      "when": {
+                        "left": {
+                          "fieldId": "visualReferences",
+                          "kind": "count"
+                        },
+                        "op": "gt",
+                        "right": {
+                          "kind": "literal",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "omitIfUndefined": true,
+                    "target": "visualReferences"
+                  }
+                ],
+                "drop": [
+                  "imageUrl",
+                  "imageUrls"
+                ],
+                "passthroughUnknown": true
+              },
+              "fieldIds": [
+                "prompt",
+                "mode",
+                "duration",
+                "resolution",
+                "aspectRatio",
+                "generateAudio",
+                "visualReferences"
+              ],
+              "pricingDimensions": [
+                {
+                  "dimensionId": "mode",
+                  "fieldId": "mode",
+                  "unit": "job"
+                },
+                {
+                  "dimensionId": "resolution",
+                  "fieldId": "resolution",
+                  "unit": "job"
+                },
+                {
+                  "dimensionId": "duration",
+                  "fieldId": "duration",
+                  "unit": "second"
+                }
+              ],
+              "toolId": "create-video"
+            },
+            "compatibility": "adapter-required",
+            "definition": {
+              "bindings": [
+                {
+                  "bindingId": "seedance-2-0-create-video",
+                  "capabilityRules": [
+                    {
+                      "capability": "video.t2v"
+                    }
+                  ],
+                  "command": {
+                    "bindings": [
+                      {
+                        "expression": {
+                          "op": "literal",
+                          "value": "create-video"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "tool"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "prompt",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "prompt"
+                      },
+                      {
+                        "expression": {
+                          "op": "allowed-or-first",
+                          "optionSet": "durations",
+                          "value": {
+                            "fieldId": "duration",
+                            "op": "field"
+                          }
+                        },
+                        "omitIfUndefined": false,
+                        "target": "duration"
+                      },
+                      {
+                        "expression": {
+                          "op": "allowed-or-first",
+                          "optionSet": "resolutions",
+                          "value": {
+                            "fieldId": "resolution",
+                            "op": "field"
+                          }
+                        },
+                        "omitIfUndefined": false,
+                        "target": "resolution"
+                      },
+                      {
+                        "expression": {
+                          "op": "allowed-or-omit",
+                          "optionSet": "aspectRatios",
+                          "value": {
+                            "fieldId": "aspectRatio",
+                            "op": "field"
+                          }
+                        },
+                        "omitIfUndefined": true,
+                        "target": "aspectRatio"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "generateAudio",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "generateAudio"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "generateAudio",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "generate_audio"
+                      },
+                      {
+                        "expression": {
+                          "op": "if",
+                          "then": {
+                            "fieldId": "visualReferences",
+                            "op": "field"
+                          },
+                          "when": {
+                            "left": {
+                              "fieldId": "visualReferences",
+                              "kind": "count"
+                            },
+                            "op": "gt",
+                            "right": {
+                              "kind": "literal",
+                              "value": 0
+                            }
+                          }
+                        },
+                        "omitIfUndefined": true,
+                        "target": "visualReferences"
+                      }
+                    ],
+                    "drop": [
+                      "imageUrl",
+                      "imageUrls"
+                    ],
+                    "passthroughUnknown": true
+                  },
+                  "fieldIds": [
+                    "prompt",
+                    "mode",
+                    "duration",
+                    "resolution",
+                    "aspectRatio",
+                    "generateAudio",
+                    "visualReferences"
+                  ],
+                  "pricingDimensions": [
+                    {
+                      "dimensionId": "mode",
+                      "fieldId": "mode",
+                      "unit": "job"
+                    },
+                    {
+                      "dimensionId": "resolution",
+                      "fieldId": "resolution",
+                      "unit": "job"
+                    },
+                    {
+                      "dimensionId": "duration",
+                      "fieldId": "duration",
+                      "unit": "second"
+                    }
+                  ],
+                  "toolId": "create-video"
+                }
+              ],
+              "canonicalModelId": "seedance-2.0",
+              "capabilities": [
+                "video.t2v"
+              ],
+              "definitionVersion": "2026-08-21",
+              "display": {
+                "badges": [],
+                "description": "Multi-shot video with sound",
+                "flags": [],
+                "iconKey": "bytedance",
+                "name": "Seedance 2.0",
+                "order": 2
+              },
+              "mediaType": "video",
+              "modelValues": {},
+              "optionSets": {
+                "aspectRatios": [
+                  "9:16",
+                  "3:4",
+                  "1:1",
+                  "4:3",
+                  "16:9",
+                  "21:9"
+                ],
+                "durations": [
+                  5,
+                  4,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "resolutions": [
+                  "720p",
+                  "480p",
+                  "1080p",
+                  "4k"
+                ]
+              },
+              "referenceSlugs": [
+                "byte-plus-seedance-2"
+              ]
+            }
+          }
+        ],
+        "pricingRules": [
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 35,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-normal-480p",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "normal"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "480p"
+                }
+              ]
+            }
+          },
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 80,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-normal-720p",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "normal"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "720p"
+                }
+              ]
+            }
+          },
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 200,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-normal-1080p",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "normal"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "1080p"
+                }
+              ]
+            }
+          },
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 400,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-normal-4k",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "normal"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "4k"
+                }
+              ]
+            }
+          },
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 30,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-fast-480p",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "fast"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "480p"
+                }
+              ]
+            }
+          },
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 70,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-fast-720p",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "fast"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "720p"
+                }
+              ]
+            }
+          }
+        ],
+        "tool": {
+          "capabilities": [
+            "video.t2v"
+          ],
+          "definitionVersion": "2026-08-21",
+          "fields": [
+            {
+              "defaultValue": "",
+              "fallbackRendererKey": "prompt-textarea",
+              "id": "prompt",
+              "kind": "prompt",
+              "label": "Describe your video",
+              "maxLength": 20000,
+              "minLength": 1,
+              "paramKey": "prompt",
+              "pricingOnly": false,
+              "rendererKey": "prompt-textarea",
+              "resetPolicy": "retain",
+              "retainWhenHidden": true
+            },
+            {
+              "defaultValue": "normal",
+              "fallbackRendererKey": "choice-select",
+              "id": "mode",
+              "kind": "choice",
+              "label": "Mode",
+              "options": [
+                {
+                  "id": "mode-fast",
+                  "label": "Fast",
+                  "value": "fast"
+                },
+                {
+                  "id": "mode-normal",
+                  "label": "Normal",
+                  "value": "normal"
+                }
+              ],
+              "paramKey": "mode",
+              "pricingOnly": true,
+              "rendererKey": "choice-segmented",
+              "resetPolicy": "default",
+              "retainWhenHidden": true
+            },
+            {
+              "defaultValue": 5,
+              "fallbackRendererKey": "number-range",
+              "id": "duration",
+              "kind": "number",
+              "label": "Duration",
+              "max": 15,
+              "min": 4,
+              "paramKey": "duration",
+              "pricingOnly": false,
+              "rendererKey": "number-range",
+              "resetPolicy": "default",
+              "retainWhenHidden": true,
+              "step": 1,
+              "unit": "s"
+            },
+            {
+              "defaultValue": "720p",
+              "fallbackRendererKey": "choice-select",
+              "id": "resolution",
+              "kind": "choice",
+              "label": "Resolution",
+              "options": [
+                {
+                  "id": "res-480p",
+                  "label": "480p",
+                  "value": "480p"
+                },
+                {
+                  "id": "res-720p",
+                  "label": "720p",
+                  "value": "720p"
+                },
+                {
+                  "enabledWhen": {
+                    "left": {
+                      "fieldId": "mode",
+                      "kind": "field"
+                    },
+                    "op": "eq",
+                    "right": {
+                      "kind": "literal",
+                      "value": "normal"
+                    }
+                  },
+                  "id": "res-1080p",
+                  "label": "1080p",
+                  "value": "1080p"
+                },
+                {
+                  "enabledWhen": {
+                    "left": {
+                      "fieldId": "mode",
+                      "kind": "field"
+                    },
+                    "op": "eq",
+                    "right": {
+                      "kind": "literal",
+                      "value": "normal"
+                    }
+                  },
+                  "id": "res-4k",
+                  "label": "4K",
+                  "value": "4k"
+                }
+              ],
+              "paramKey": "resolution",
+              "pricingOnly": false,
+              "rendererKey": "choice-select",
+              "resetPolicy": "default",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": "16:9",
+              "fallbackRendererKey": "choice-select",
+              "id": "aspectRatio",
+              "kind": "choice",
+              "label": "Aspect ratio",
+              "options": [
+                {
+                  "id": "ratio-auto",
+                  "label": "Auto",
+                  "value": "auto"
+                },
+                {
+                  "id": "ratio-9-16",
+                  "label": "9:16",
+                  "value": "9:16"
+                },
+                {
+                  "id": "ratio-3-4",
+                  "label": "3:4",
+                  "value": "3:4"
+                },
+                {
+                  "id": "ratio-1-1",
+                  "label": "1:1",
+                  "value": "1:1"
+                },
+                {
+                  "id": "ratio-4-3",
+                  "label": "4:3",
+                  "value": "4:3"
+                },
+                {
+                  "id": "ratio-16-9",
+                  "label": "16:9",
+                  "value": "16:9"
+                },
+                {
+                  "id": "ratio-21-9",
+                  "label": "21:9",
+                  "value": "21:9"
+                }
+              ],
+              "paramKey": "aspectRatio",
+              "pricingOnly": false,
+              "rendererKey": "choice-segmented",
+              "resetPolicy": "default",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": true,
+              "fallbackRendererKey": "boolean-switch",
+              "id": "generateAudio",
+              "kind": "boolean",
+              "label": "Audio",
+              "paramKey": "generateAudio",
+              "pricingOnly": false,
+              "rendererKey": "boolean-switch",
+              "resetPolicy": "default",
+              "retainWhenHidden": true
+            },
+            {
+              "accept": [
+                "image/*"
+              ],
+              "defaultValue": [],
+              "fallbackRendererKey": "media-upload",
+              "id": "visualReferences",
+              "kind": "media",
+              "label": "Add visual references",
+              "maxItemBytes": 31457280,
+              "maxItems": 15,
+              "maxTotalBytes": 471859200,
+              "minItems": 0,
+              "paramKey": "visualReferences",
+              "pricingOnly": false,
+              "rendererKey": "media-upload",
+              "resetPolicy": "clear",
+              "retainWhenHidden": false
+            }
+          ],
+          "layout": {
+            "sections": [
+              {
+                "fieldIds": [
+                  "visualReferences",
+                  "prompt"
+                ],
+                "id": "composer",
+                "slot": "left-rail"
+              },
+              {
+                "fieldIds": [
+                  "generateAudio"
+                ],
+                "id": "audio",
+                "slot": "left-rail-half"
+              },
+              {
+                "fieldIds": [
+                  "mode",
+                  "aspectRatio",
+                  "resolution",
+                  "duration"
+                ],
+                "id": "output",
+                "slot": "output-popover"
+              }
+            ],
+            "shell": "video-workbench-v1"
+          },
+          "rendererKeys": [
+            "prompt-textarea",
+            "choice-segmented",
+            "choice-select",
+            "number-range",
+            "boolean-switch",
+            "media-upload"
+          ],
+          "route": {
+            "compatibilitySlugs": [],
+            "family": "suite",
+            "modelSegment": true,
+            "slug": "create-video"
+          },
+          "selector": {
+            "defaultModelRef": "seedance-2.0",
+            "selectorId": "create-video-model",
+            "virtualModels": []
+          },
+          "title": "Text to Video",
+          "toolId": "create-video"
+        }
+      }
+    ]
+  },
+  "compilerVersion": "1.0.0",
+  "definitionVersion": "pilot-v1",
+  "runtimeVersion": "1.0.0",
+  "server": {
+    "auditBindings": [
+      "gpt-image-2-create-image",
+      "seedance-2-0-create-video"
+    ],
+    "tools": [
+      {
+        "models": [
+          {
+            "binding": {
+              "bindingId": "gpt-image-2-create-image",
+              "capabilityRules": [
+                {
+                  "capability": "image.i2i",
+                  "when": {
+                    "left": {
+                      "fieldId": "visualReferences",
+                      "kind": "count"
+                    },
+                    "op": "gt",
+                    "right": {
+                      "kind": "literal",
+                      "value": 0
+                    }
+                  }
+                },
+                {
+                  "capability": "image.t2i"
+                }
+              ],
+              "command": {
+                "bindings": [
+                  {
+                    "expression": {
+                      "op": "literal",
+                      "value": "create-image"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "tool"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "prompt",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "prompt"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "aspectRatio",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "aspectRatio"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "imageCount",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "imageCount"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "quality",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "quality"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "outputFormat",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "outputFormat"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "autoEnhancePrompt",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "autoEnhancePrompt"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "visualReferences",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "visualReferences"
+                  },
+                  {
+                    "expression": {
+                      "op": "if",
+                      "then": {
+                        "fieldId": "visualReferences",
+                        "op": "field"
+                      },
+                      "when": {
+                        "left": {
+                          "fieldId": "visualReferences",
+                          "kind": "count"
+                        },
+                        "op": "gt",
+                        "right": {
+                          "kind": "literal",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "omitIfUndefined": true,
+                    "target": "imageUrls"
+                  }
+                ],
+                "drop": [],
+                "passthroughUnknown": true
+              },
+              "fieldIds": [
+                "prompt",
+                "visualReferences",
+                "aspectRatio",
+                "imageCount",
+                "quality",
+                "outputFormat",
+                "autoEnhancePrompt"
+              ],
+              "pricingDimensions": [
+                {
+                  "dimensionId": "imageCount",
+                  "fieldId": "imageCount",
+                  "unit": "image"
+                },
+                {
+                  "dimensionId": "quality",
+                  "fieldId": "quality",
+                  "unit": "job"
+                }
+              ],
+              "toolId": "create-image"
+            },
+            "compatibility": "runtime-required",
+            "definition": {
+              "bindings": [
+                {
+                  "bindingId": "gpt-image-2-create-image",
+                  "capabilityRules": [
+                    {
+                      "capability": "image.i2i",
+                      "when": {
+                        "left": {
+                          "fieldId": "visualReferences",
+                          "kind": "count"
+                        },
+                        "op": "gt",
+                        "right": {
+                          "kind": "literal",
+                          "value": 0
+                        }
+                      }
+                    },
+                    {
+                      "capability": "image.t2i"
+                    }
+                  ],
+                  "command": {
+                    "bindings": [
+                      {
+                        "expression": {
+                          "op": "literal",
+                          "value": "create-image"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "tool"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "prompt",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "prompt"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "aspectRatio",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "aspectRatio"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "imageCount",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "imageCount"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "quality",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "quality"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "outputFormat",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "outputFormat"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "autoEnhancePrompt",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "autoEnhancePrompt"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "visualReferences",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "visualReferences"
+                      },
+                      {
+                        "expression": {
+                          "op": "if",
+                          "then": {
+                            "fieldId": "visualReferences",
+                            "op": "field"
+                          },
+                          "when": {
+                            "left": {
+                              "fieldId": "visualReferences",
+                              "kind": "count"
+                            },
+                            "op": "gt",
+                            "right": {
+                              "kind": "literal",
+                              "value": 0
+                            }
+                          }
+                        },
+                        "omitIfUndefined": true,
+                        "target": "imageUrls"
+                      }
+                    ],
+                    "drop": [],
+                    "passthroughUnknown": true
+                  },
+                  "fieldIds": [
+                    "prompt",
+                    "visualReferences",
+                    "aspectRatio",
+                    "imageCount",
+                    "quality",
+                    "outputFormat",
+                    "autoEnhancePrompt"
+                  ],
+                  "pricingDimensions": [
+                    {
+                      "dimensionId": "imageCount",
+                      "fieldId": "imageCount",
+                      "unit": "image"
+                    },
+                    {
+                      "dimensionId": "quality",
+                      "fieldId": "quality",
+                      "unit": "job"
+                    }
+                  ],
+                  "toolId": "create-image"
+                }
+              ],
+              "canonicalModelId": "gpt-image-2",
+              "capabilities": [
+                "image.t2i",
+                "image.i2i"
+              ],
+              "definitionVersion": "2026-08-20",
+              "display": {
+                "badges": [
+                  "Reference"
+                ],
+                "description": "OpenAI's next-gen image model",
+                "flags": [
+                  "New"
+                ],
+                "iconKey": "openai",
+                "name": "GPT Image 2",
+                "order": 0
+              },
+              "mediaType": "image",
+              "modelValues": {},
+              "optionSets": {},
+              "referenceSlugs": [
+                "gpt-image-2"
+              ]
+            }
+          }
+        ],
+        "pricingRules": [],
+        "tool": {
+          "capabilities": [
+            "image.t2i",
+            "image.i2i"
+          ],
+          "definitionVersion": "2026-08-20",
+          "fields": [
+            {
+              "defaultValue": "",
+              "fallbackRendererKey": "prompt-textarea",
+              "id": "prompt",
+              "kind": "prompt",
+              "label": "Prompt",
+              "maxLength": 20000,
+              "minLength": 0,
+              "paramKey": "prompt",
+              "pricingOnly": false,
+              "rendererKey": "prompt-textarea",
+              "resetPolicy": "retain",
+              "retainWhenHidden": true
+            },
+            {
+              "accept": [
+                "image/*"
+              ],
+              "defaultValue": [],
+              "fallbackRendererKey": "media-upload",
+              "id": "visualReferences",
+              "kind": "media",
+              "label": "Add visual references",
+              "maxItemBytes": 52428800,
+              "maxItems": 16,
+              "maxTotalBytes": 52428800,
+              "minItems": 0,
+              "paramKey": "visualReferences",
+              "pricingOnly": false,
+              "rendererKey": "media-upload",
+              "resetPolicy": "clear",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": "1:1",
+              "fallbackRendererKey": "choice-select",
+              "id": "aspectRatio",
+              "kind": "choice",
+              "label": "Aspect ratio",
+              "options": [
+                {
+                  "id": "ratio-9-21",
+                  "label": "9:21",
+                  "value": "9:21"
+                },
+                {
+                  "id": "ratio-9-16",
+                  "label": "9:16",
+                  "value": "9:16"
+                },
+                {
+                  "id": "ratio-2-3",
+                  "label": "2:3",
+                  "value": "2:3"
+                },
+                {
+                  "id": "ratio-3-4",
+                  "label": "3:4",
+                  "value": "3:4"
+                },
+                {
+                  "id": "ratio-4-5",
+                  "label": "4:5",
+                  "value": "4:5"
+                },
+                {
+                  "id": "ratio-1-1",
+                  "label": "1:1",
+                  "value": "1:1"
+                },
+                {
+                  "id": "ratio-5-4",
+                  "label": "5:4",
+                  "value": "5:4"
+                },
+                {
+                  "id": "ratio-4-3",
+                  "label": "4:3",
+                  "value": "4:3"
+                },
+                {
+                  "id": "ratio-3-2",
+                  "label": "3:2",
+                  "value": "3:2"
+                },
+                {
+                  "id": "ratio-16-9",
+                  "label": "16:9",
+                  "value": "16:9"
+                },
+                {
+                  "id": "ratio-21-9",
+                  "label": "21:9",
+                  "value": "21:9"
+                }
+              ],
+              "paramKey": "aspectRatio",
+              "pricingOnly": false,
+              "rendererKey": "choice-segmented",
+              "resetPolicy": "default",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": 1,
+              "fallbackRendererKey": "number-range",
+              "id": "imageCount",
+              "kind": "number",
+              "label": "Number of images",
+              "max": 8,
+              "min": 1,
+              "paramKey": "imageCount",
+              "pricingOnly": false,
+              "rendererKey": "number-range",
+              "resetPolicy": "default",
+              "retainWhenHidden": true,
+              "step": 1,
+              "unit": "image"
+            },
+            {
+              "defaultValue": "auto",
+              "fallbackRendererKey": "choice-select",
+              "id": "quality",
+              "kind": "choice",
+              "label": "Quality",
+              "options": [
+                {
+                  "id": "quality-auto",
+                  "label": "Auto",
+                  "value": "auto"
+                },
+                {
+                  "id": "quality-low",
+                  "label": "Low",
+                  "value": "low"
+                },
+                {
+                  "id": "quality-medium",
+                  "label": "Medium",
+                  "value": "medium"
+                },
+                {
+                  "id": "quality-high",
+                  "label": "High",
+                  "value": "high"
+                }
+              ],
+              "paramKey": "quality",
+              "pricingOnly": false,
+              "rendererKey": "choice-segmented",
+              "resetPolicy": "default",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": "png",
+              "fallbackRendererKey": "choice-select",
+              "id": "outputFormat",
+              "kind": "choice",
+              "label": "Output format",
+              "options": [
+                {
+                  "id": "format-png",
+                  "label": "PNG",
+                  "value": "png"
+                },
+                {
+                  "id": "format-jpeg",
+                  "label": "JPEG",
+                  "value": "jpeg"
+                },
+                {
+                  "id": "format-webp",
+                  "label": "WEBP",
+                  "value": "webp"
+                }
+              ],
+              "paramKey": "outputFormat",
+              "pricingOnly": false,
+              "rendererKey": "choice-select",
+              "resetPolicy": "default",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": true,
+              "fallbackRendererKey": "boolean-switch",
+              "id": "autoEnhancePrompt",
+              "kind": "boolean",
+              "label": "Auto polish",
+              "paramKey": "autoEnhancePrompt",
+              "pricingOnly": false,
+              "rendererKey": "boolean-switch",
+              "resetPolicy": "default",
+              "retainWhenHidden": true
+            }
+          ],
+          "layout": {
+            "sections": [
+              {
+                "fieldIds": [
+                  "visualReferences",
+                  "prompt"
+                ],
+                "id": "composer",
+                "slot": "left-rail"
+              },
+              {
+                "fieldIds": [
+                  "aspectRatio",
+                  "imageCount",
+                  "quality",
+                  "outputFormat",
+                  "autoEnhancePrompt"
+                ],
+                "id": "output",
+                "slot": "output-popover"
+              }
+            ],
+            "shell": "image-workbench-v1"
+          },
+          "rendererKeys": [
+            "prompt-textarea",
+            "media-upload",
+            "choice-segmented",
+            "choice-select",
+            "number-range",
+            "boolean-switch"
+          ],
+          "route": {
+            "compatibilitySlugs": [],
+            "family": "suite",
+            "modelSegment": true,
+            "slug": "create-image"
+          },
+          "selector": {
+            "defaultModelRef": "gpt-image-2",
+            "selectorId": "create-image-model",
+            "virtualModels": [
+              "auto"
+            ]
+          },
+          "title": "Create Image",
+          "toolId": "create-image"
+        }
+      },
+      {
+        "models": [
+          {
+            "binding": {
+              "bindingId": "seedance-2-0-create-video",
+              "capabilityRules": [
+                {
+                  "capability": "video.t2v"
+                }
+              ],
+              "command": {
+                "bindings": [
+                  {
+                    "expression": {
+                      "op": "literal",
+                      "value": "create-video"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "tool"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "prompt",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "prompt"
+                  },
+                  {
+                    "expression": {
+                      "op": "allowed-or-first",
+                      "optionSet": "durations",
+                      "value": {
+                        "fieldId": "duration",
+                        "op": "field"
+                      }
+                    },
+                    "omitIfUndefined": false,
+                    "target": "duration"
+                  },
+                  {
+                    "expression": {
+                      "op": "allowed-or-first",
+                      "optionSet": "resolutions",
+                      "value": {
+                        "fieldId": "resolution",
+                        "op": "field"
+                      }
+                    },
+                    "omitIfUndefined": false,
+                    "target": "resolution"
+                  },
+                  {
+                    "expression": {
+                      "op": "allowed-or-omit",
+                      "optionSet": "aspectRatios",
+                      "value": {
+                        "fieldId": "aspectRatio",
+                        "op": "field"
+                      }
+                    },
+                    "omitIfUndefined": true,
+                    "target": "aspectRatio"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "generateAudio",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "generateAudio"
+                  },
+                  {
+                    "expression": {
+                      "fieldId": "generateAudio",
+                      "op": "field"
+                    },
+                    "omitIfUndefined": false,
+                    "target": "generate_audio"
+                  },
+                  {
+                    "expression": {
+                      "op": "if",
+                      "then": {
+                        "fieldId": "visualReferences",
+                        "op": "field"
+                      },
+                      "when": {
+                        "left": {
+                          "fieldId": "visualReferences",
+                          "kind": "count"
+                        },
+                        "op": "gt",
+                        "right": {
+                          "kind": "literal",
+                          "value": 0
+                        }
+                      }
+                    },
+                    "omitIfUndefined": true,
+                    "target": "visualReferences"
+                  }
+                ],
+                "drop": [
+                  "imageUrl",
+                  "imageUrls"
+                ],
+                "passthroughUnknown": true
+              },
+              "fieldIds": [
+                "prompt",
+                "mode",
+                "duration",
+                "resolution",
+                "aspectRatio",
+                "generateAudio",
+                "visualReferences"
+              ],
+              "pricingDimensions": [
+                {
+                  "dimensionId": "mode",
+                  "fieldId": "mode",
+                  "unit": "job"
+                },
+                {
+                  "dimensionId": "resolution",
+                  "fieldId": "resolution",
+                  "unit": "job"
+                },
+                {
+                  "dimensionId": "duration",
+                  "fieldId": "duration",
+                  "unit": "second"
+                }
+              ],
+              "toolId": "create-video"
+            },
+            "compatibility": "adapter-required",
+            "definition": {
+              "bindings": [
+                {
+                  "bindingId": "seedance-2-0-create-video",
+                  "capabilityRules": [
+                    {
+                      "capability": "video.t2v"
+                    }
+                  ],
+                  "command": {
+                    "bindings": [
+                      {
+                        "expression": {
+                          "op": "literal",
+                          "value": "create-video"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "tool"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "prompt",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "prompt"
+                      },
+                      {
+                        "expression": {
+                          "op": "allowed-or-first",
+                          "optionSet": "durations",
+                          "value": {
+                            "fieldId": "duration",
+                            "op": "field"
+                          }
+                        },
+                        "omitIfUndefined": false,
+                        "target": "duration"
+                      },
+                      {
+                        "expression": {
+                          "op": "allowed-or-first",
+                          "optionSet": "resolutions",
+                          "value": {
+                            "fieldId": "resolution",
+                            "op": "field"
+                          }
+                        },
+                        "omitIfUndefined": false,
+                        "target": "resolution"
+                      },
+                      {
+                        "expression": {
+                          "op": "allowed-or-omit",
+                          "optionSet": "aspectRatios",
+                          "value": {
+                            "fieldId": "aspectRatio",
+                            "op": "field"
+                          }
+                        },
+                        "omitIfUndefined": true,
+                        "target": "aspectRatio"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "generateAudio",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "generateAudio"
+                      },
+                      {
+                        "expression": {
+                          "fieldId": "generateAudio",
+                          "op": "field"
+                        },
+                        "omitIfUndefined": false,
+                        "target": "generate_audio"
+                      },
+                      {
+                        "expression": {
+                          "op": "if",
+                          "then": {
+                            "fieldId": "visualReferences",
+                            "op": "field"
+                          },
+                          "when": {
+                            "left": {
+                              "fieldId": "visualReferences",
+                              "kind": "count"
+                            },
+                            "op": "gt",
+                            "right": {
+                              "kind": "literal",
+                              "value": 0
+                            }
+                          }
+                        },
+                        "omitIfUndefined": true,
+                        "target": "visualReferences"
+                      }
+                    ],
+                    "drop": [
+                      "imageUrl",
+                      "imageUrls"
+                    ],
+                    "passthroughUnknown": true
+                  },
+                  "fieldIds": [
+                    "prompt",
+                    "mode",
+                    "duration",
+                    "resolution",
+                    "aspectRatio",
+                    "generateAudio",
+                    "visualReferences"
+                  ],
+                  "pricingDimensions": [
+                    {
+                      "dimensionId": "mode",
+                      "fieldId": "mode",
+                      "unit": "job"
+                    },
+                    {
+                      "dimensionId": "resolution",
+                      "fieldId": "resolution",
+                      "unit": "job"
+                    },
+                    {
+                      "dimensionId": "duration",
+                      "fieldId": "duration",
+                      "unit": "second"
+                    }
+                  ],
+                  "toolId": "create-video"
+                }
+              ],
+              "canonicalModelId": "seedance-2.0",
+              "capabilities": [
+                "video.t2v"
+              ],
+              "definitionVersion": "2026-08-21",
+              "display": {
+                "badges": [],
+                "description": "Multi-shot video with sound",
+                "flags": [],
+                "iconKey": "bytedance",
+                "name": "Seedance 2.0",
+                "order": 2
+              },
+              "mediaType": "video",
+              "modelValues": {},
+              "optionSets": {
+                "aspectRatios": [
+                  "9:16",
+                  "3:4",
+                  "1:1",
+                  "4:3",
+                  "16:9",
+                  "21:9"
+                ],
+                "durations": [
+                  5,
+                  4,
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11,
+                  12,
+                  13,
+                  14,
+                  15
+                ],
+                "resolutions": [
+                  "720p",
+                  "480p",
+                  "1080p",
+                  "4k"
+                ]
+              },
+              "referenceSlugs": [
+                "byte-plus-seedance-2"
+              ]
+            }
+          }
+        ],
+        "pricingRules": [
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 35,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-normal-480p",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "normal"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "480p"
+                }
+              ]
+            }
+          },
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 80,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-normal-720p",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "normal"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "720p"
+                }
+              ]
+            }
+          },
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 200,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-normal-1080p",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "normal"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "1080p"
+                }
+              ]
+            }
+          },
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 400,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-normal-4k",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "normal"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "4k"
+                }
+              ]
+            }
+          },
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 30,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-fast-480p",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "fast"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "480p"
+                }
+              ]
+            }
+          },
+          {
+            "capability": "video.t2v",
+            "exclusiveGroup": "seedance-2.0-base",
+            "formula": {
+              "creditsPerUnit": 70,
+              "kind": "rate",
+              "quantityDimension": "duration"
+            },
+            "modelId": "seedance-2.0",
+            "pricingVersion": "pilot-v1",
+            "priority": 100,
+            "rounding": "ceil",
+            "ruleId": "seedance-2-0-fast-720p",
+            "toolId": "create-video",
+            "when": {
+              "op": "and",
+              "predicates": [
+                {
+                  "dimension": "mode",
+                  "op": "eq",
+                  "value": "fast"
+                },
+                {
+                  "dimension": "resolution",
+                  "op": "eq",
+                  "value": "720p"
+                }
+              ]
+            }
+          }
+        ],
+        "tool": {
+          "capabilities": [
+            "video.t2v"
+          ],
+          "definitionVersion": "2026-08-21",
+          "fields": [
+            {
+              "defaultValue": "",
+              "fallbackRendererKey": "prompt-textarea",
+              "id": "prompt",
+              "kind": "prompt",
+              "label": "Describe your video",
+              "maxLength": 20000,
+              "minLength": 1,
+              "paramKey": "prompt",
+              "pricingOnly": false,
+              "rendererKey": "prompt-textarea",
+              "resetPolicy": "retain",
+              "retainWhenHidden": true
+            },
+            {
+              "defaultValue": "normal",
+              "fallbackRendererKey": "choice-select",
+              "id": "mode",
+              "kind": "choice",
+              "label": "Mode",
+              "options": [
+                {
+                  "id": "mode-fast",
+                  "label": "Fast",
+                  "value": "fast"
+                },
+                {
+                  "id": "mode-normal",
+                  "label": "Normal",
+                  "value": "normal"
+                }
+              ],
+              "paramKey": "mode",
+              "pricingOnly": true,
+              "rendererKey": "choice-segmented",
+              "resetPolicy": "default",
+              "retainWhenHidden": true
+            },
+            {
+              "defaultValue": 5,
+              "fallbackRendererKey": "number-range",
+              "id": "duration",
+              "kind": "number",
+              "label": "Duration",
+              "max": 15,
+              "min": 4,
+              "paramKey": "duration",
+              "pricingOnly": false,
+              "rendererKey": "number-range",
+              "resetPolicy": "default",
+              "retainWhenHidden": true,
+              "step": 1,
+              "unit": "s"
+            },
+            {
+              "defaultValue": "720p",
+              "fallbackRendererKey": "choice-select",
+              "id": "resolution",
+              "kind": "choice",
+              "label": "Resolution",
+              "options": [
+                {
+                  "id": "res-480p",
+                  "label": "480p",
+                  "value": "480p"
+                },
+                {
+                  "id": "res-720p",
+                  "label": "720p",
+                  "value": "720p"
+                },
+                {
+                  "enabledWhen": {
+                    "left": {
+                      "fieldId": "mode",
+                      "kind": "field"
+                    },
+                    "op": "eq",
+                    "right": {
+                      "kind": "literal",
+                      "value": "normal"
+                    }
+                  },
+                  "id": "res-1080p",
+                  "label": "1080p",
+                  "value": "1080p"
+                },
+                {
+                  "enabledWhen": {
+                    "left": {
+                      "fieldId": "mode",
+                      "kind": "field"
+                    },
+                    "op": "eq",
+                    "right": {
+                      "kind": "literal",
+                      "value": "normal"
+                    }
+                  },
+                  "id": "res-4k",
+                  "label": "4K",
+                  "value": "4k"
+                }
+              ],
+              "paramKey": "resolution",
+              "pricingOnly": false,
+              "rendererKey": "choice-select",
+              "resetPolicy": "default",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": "16:9",
+              "fallbackRendererKey": "choice-select",
+              "id": "aspectRatio",
+              "kind": "choice",
+              "label": "Aspect ratio",
+              "options": [
+                {
+                  "id": "ratio-auto",
+                  "label": "Auto",
+                  "value": "auto"
+                },
+                {
+                  "id": "ratio-9-16",
+                  "label": "9:16",
+                  "value": "9:16"
+                },
+                {
+                  "id": "ratio-3-4",
+                  "label": "3:4",
+                  "value": "3:4"
+                },
+                {
+                  "id": "ratio-1-1",
+                  "label": "1:1",
+                  "value": "1:1"
+                },
+                {
+                  "id": "ratio-4-3",
+                  "label": "4:3",
+                  "value": "4:3"
+                },
+                {
+                  "id": "ratio-16-9",
+                  "label": "16:9",
+                  "value": "16:9"
+                },
+                {
+                  "id": "ratio-21-9",
+                  "label": "21:9",
+                  "value": "21:9"
+                }
+              ],
+              "paramKey": "aspectRatio",
+              "pricingOnly": false,
+              "rendererKey": "choice-segmented",
+              "resetPolicy": "default",
+              "retainWhenHidden": false
+            },
+            {
+              "defaultValue": true,
+              "fallbackRendererKey": "boolean-switch",
+              "id": "generateAudio",
+              "kind": "boolean",
+              "label": "Audio",
+              "paramKey": "generateAudio",
+              "pricingOnly": false,
+              "rendererKey": "boolean-switch",
+              "resetPolicy": "default",
+              "retainWhenHidden": true
+            },
+            {
+              "accept": [
+                "image/*"
+              ],
+              "defaultValue": [],
+              "fallbackRendererKey": "media-upload",
+              "id": "visualReferences",
+              "kind": "media",
+              "label": "Add visual references",
+              "maxItemBytes": 31457280,
+              "maxItems": 15,
+              "maxTotalBytes": 471859200,
+              "minItems": 0,
+              "paramKey": "visualReferences",
+              "pricingOnly": false,
+              "rendererKey": "media-upload",
+              "resetPolicy": "clear",
+              "retainWhenHidden": false
+            }
+          ],
+          "layout": {
+            "sections": [
+              {
+                "fieldIds": [
+                  "visualReferences",
+                  "prompt"
+                ],
+                "id": "composer",
+                "slot": "left-rail"
+              },
+              {
+                "fieldIds": [
+                  "generateAudio"
+                ],
+                "id": "audio",
+                "slot": "left-rail-half"
+              },
+              {
+                "fieldIds": [
+                  "mode",
+                  "aspectRatio",
+                  "resolution",
+                  "duration"
+                ],
+                "id": "output",
+                "slot": "output-popover"
+              }
+            ],
+            "shell": "video-workbench-v1"
+          },
+          "rendererKeys": [
+            "prompt-textarea",
+            "choice-segmented",
+            "choice-select",
+            "number-range",
+            "boolean-switch",
+            "media-upload"
+          ],
+          "route": {
+            "compatibilitySlugs": [],
+            "family": "suite",
+            "modelSegment": true,
+            "slug": "create-video"
+          },
+          "selector": {
+            "defaultModelRef": "seedance-2.0",
+            "selectorId": "create-video-model",
+            "virtualModels": []
+          },
+          "title": "Text to Video",
+          "toolId": "create-video"
+        }
+      }
+    ]
+  },
+  "sourceHash": "c06e8f54c9ae99cbad30de3b347331ac446d1751fb4bc7e5152f95e8da9a8c56"
+}

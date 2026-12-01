@@ -1,0 +1,162 @@
+[
+  {
+    "code": "gender",
+    "nameI18n": {
+      "en": "Gender",
+      "zh": "性别"
+    },
+    "options": [
+      {
+        "code": "female",
+        "nameI18n": {
+          "en": "Female",
+          "zh": "女"
+        }
+      },
+      {
+        "code": "male",
+        "nameI18n": {
+          "en": "Male",
+          "zh": "男"
+        }
+      }
+    ]
+  },
+  {
+    "code": "age_group",
+    "nameI18n": {
+      "en": "Age",
+      "zh": "年龄段"
+    },
+    "options": [
+      {
+        "code": "child",
+        "nameI18n": {
+          "en": "Child",
+          "zh": "儿童"
+        }
+      },
+      {
+        "code": "teen",
+        "nameI18n": {
+          "en": "Teen",
+          "zh": "少年"
+        }
+      },
+      {
+        "code": "young",
+        "nameI18n": {
+          "en": "Young adult",
+          "zh": "青年"
+        }
+      },
+      {
+        "code": "middle_aged",
+        "nameI18n": {
+          "en": "Middle-aged",
+          "zh": "中年"
+        }
+      },
+      {
+        "code": "elderly",
+        "nameI18n": {
+          "en": "Senior",
+          "zh": "老年"
+        }
+      }
+    ]
+  },
+  {
+    "code": "accent",
+    "nameI18n": {
+      "en": "Accent",
+      "zh": "口音"
+    },
+    "options": []
+  },
+  {
+    "code": "languages",
+    "nameI18n": {
+      "en": "Language",
+      "zh": "语言"
+    },
+    "options": [
+      {
+        "code": "en-US",
+        "nameI18n": {
+          "en": "English (US)",
+          "zh": "英语（美国）"
+        }
+      },
+      {
+        "code": "zh-CN",
+        "nameI18n": {
+          "en": "Chinese (Mandarin)",
+          "zh": "中文（普通话）"
+        }
+      }
+    ]
+  },
+  {
+    "code": "translate_language",
+    "nameI18n": {
+      "en": "Translation",
+      "zh": "翻译语言"
+    },
+    "options": []
+  },
+  {
+    "code": "emotion_eleven_labs_v4",
+    "nameI18n": {
+      "en": "Emotion",
+      "zh": "情绪"
+    },
+    "options": []
+  },
+  {
+    "code": "voice_styles",
+    "nameI18n": {
+      "en": "Style",
+      "zh": "风格"
+    },
+    "options": [
+      {
+        "code": "natural",
+        "nameI18n": {
+          "en": "Natural",
+          "zh": "自然"
+        }
+      }
+    ]
+  },
+  {
+    "code": "use_cases",
+    "nameI18n": {
+      "en": "Use case",
+      "zh": "用途"
+    },
+    "options": [
+      {
+        "code": "narration",
+        "nameI18n": {
+          "en": "Narration",
+          "zh": "旁白"
+        }
+      },
+      {
+        "code": "role_play",
+        "nameI18n": {
+          "en": "Character",
+          "zh": "角色"
+        }
+      },
+      {
+        "code": "advertising",
+        "nameI18n": {
+          "en": "Advertising",
+          "zh": "广告"
+        }
+      }
+    ]
+  }
+]

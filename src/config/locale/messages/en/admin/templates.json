@@ -1,0 +1,38 @@
+{
+  "fields": {
+    "cover": "Cover",
+    "name": "Name",
+    "prompt": "Prompt",
+    "resource_type": "Type",
+    "tool": "Tool",
+    "status": "Status",
+    "sort_order": "Sort",
+    "source": "Source",
+    "video_url": "Video URL (media.this site)",
+    "updated_at": "Updated",
+    "confirm": "Type DELETE to confirm"
+  },
+  "list": {
+    "title": "Templates",
+    "crumbs": { "admin": "Admin", "templates": "Templates" },
+    "buttons": { "add": "Add template", "edit": "Edit", "delete": "Delete" },
+    "filters": { "all": "All" }
+  },
+  "edit": {
+    "title": "Edit template",
+    "crumbs": { "admin": "Admin", "templates": "Templates", "edit": "Edit" },
+    "buttons": { "submit": "Save" }
+  },
+  "delete": {
+    "title": "Delete template",
+    "crumbs": { "admin": "Admin", "templates": "Templates", "delete": "Delete" },
+    "buttons": { "submit": "Delete permanently" },
+    "tip": "Deleting removes the row; media stays in R2. To take a template off the site without deleting it, set status to hidden instead."
+  },
+  "add": {
+    "title": "Add template",
+    "crumbs": { "admin": "Admin", "templates": "Templates", "add": "Add" },
+    "buttons": { "submit": "Create" },
+    "tip": "Manual templates must reference media already on media.this site."
+  }
+}

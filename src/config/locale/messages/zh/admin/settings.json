@@ -1,0 +1,31 @@
+{
+  "title": "系统设置",
+  "description": "此处的配置保存在数据库中；若存在同名（大写）环境变量，以环境变量为准。",
+  "save": "保存",
+  "saved": "设置已保存",
+  "tabs": {
+    "general": "常规",
+    "auth": "登录方式",
+    "email": "邮件",
+    "storage": "存储",
+    "ai": "AI",
+    "analytics": "统计分析"
+  },
+  "groups": {
+    "appinfo": "站点信息",
+    "user_role": "默认角色",
+    "credit": "新用户积分",
+    "email_auth": "邮箱密码登录",
+    "google_auth": "Google",
+    "github_auth": "GitHub",
+    "apple_auth": "Apple",
+    "discord_auth": "Discord",
+    "twitter_auth": "X",
+    "resend": "Resend",
+    "r2": "Cloudflare R2",
+    "s3": "S3 兼容存储",
+    "openrouter": "OpenRouter",
+    "google_analytics": "Google Analytics",
+    "cloudflare_analytics": "Cloudflare Web Analytics"
+  }
+}
